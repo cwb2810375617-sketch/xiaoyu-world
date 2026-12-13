@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh"><head><link rel="preload" as="image" href="cover.webp" fetchpriority="high"><meta charset="utf-8"><title>小昱的世界 · 昱城</title><meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content,viewport-fit=cover"><style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+<html lang="zh"><head><link rel="preload" as="image" href="night.webp" fetchpriority="high"><meta charset="utf-8"><title>小昱的世界 · 昱城</title><meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content,viewport-fit=cover"><style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{--ink:#172633;--light:#fff4d6;--amber:#ffd58b;--glass:#10222df5;--stroke:#e9c98f82;--serif:"STSong","SimSun","Songti SC","Noto Serif CJK SC",serif}
 body{margin:0;background:#07131b;font:500 16px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;color:var(--light);width:100vw;height:100dvh;overflow:hidden;display:grid;place-items:center;user-select:none}
 main{width:min(100vw,177.77777dvh);position:relative;aspect-ratio:16/9;container-type:inline-size;overflow:clip;isolation:isolate}
@@ -276,15 +276,132 @@ nav button:hover{background:#512f2438;color:#fff}
  #area small{margin-left:1cqw}
  #action button{font-size:14px;min-height:39px}
 }
+
+.skyTitle .ill{inset:0;background-size:cover;background-position:center}
+.skyTitle .ill:after{background:linear-gradient(90deg,#06172f5c,transparent 65%)}
+.skyTitle .heroText{left:7%;top:28%;text-shadow:0 .4cqw 1cqw #0f243a}
+.skyTitle h1{color:#fff1ce;letter-spacing:.1em;font-weight:500}
+.skyTitle .kicker{color:#f2c982;font:500 1.4cqw var(--serif)}
+.skyTitle .tagline{color:#f5d99a;font-size:2.45cqw;letter-spacing:.34em}
+.skyTitle .coverButtons{left:7%;top:69%}
+.skyTitle .coverButtons button,.chapters .cross{background:#08243bac;color:#fff2dc;border:1px solid #e7c38588;min-width:9cqw}
+.skyTitle .coverButtons button.gold,.cold .gold,.chapters .gold,.reward .gold,.mini .gold{background:linear-gradient(130deg,#fbe6ae,#e9b370);color:#3e271a;border-color:#ffedbc;box-shadow:0 .5cqw 2cqw #ffbe5638}
+.skyTitle .ill:before{background-size:13% 18%;opacity:.65}
+#area b{font-size:max(2cqw,15px)}
+#area{max-width:47%;top:1.55cqw;cursor:pointer;line-height:1.12}
+#area div{margin-top:.55cqw;font-size:max(1.44cqw,11px);letter-spacing:.01em}
+#area .progressMarks{display:flex;width:24cqw;gap:.44cqw;margin-top:.75cqw}
+#area .progressMarks:after{content:none}
+.progressMarks i{background:#e8eeed60;box-shadow:0 1px 4px #33252b7d;flex:1;height:.32cqw;min-height:2px;border-radius:2px}
+.progressMarks i.lit{background:#ffe19d;box-shadow:0 0 .4cqw #ffbe5e}
+#talents{position:absolute;bottom:1.65cqw;left:19%;display:flex;gap:1cqw}
+#talents button{border-radius:4cqw;background:#122738a1;color:#fff5da;font-size:max(1.36cqw,12px);padding:.6cqw 1.35cqw;border-color:#ffe9ae70}
+#control span{display:none}
+nav button{padding-inline:1.06cqw;letter-spacing:.06em}
+nav button+button:before{margin-left:-1.04cqw}
+#pins button.pin.storyPin:after{width:45%;height:30%;left:27%;top:32%;background:linear-gradient(32deg,transparent 49%,#ad623e 50% 56%,transparent 57%) left top/51% 86% no-repeat,linear-gradient(-32deg,transparent 49%,#ad623e 50% 56%,transparent 57%) right top/51% 86% no-repeat,#fff1ba;border-radius:12%;rotate:-9deg;outline:1px solid #a7663c;outline-offset:0;box-shadow:0 0 1.3cqw .4cqw #ffbd60}
+.cap{color:#efd18c;font-size:max(1.35cqw,11px);font-family:var(--serif);letter-spacing:.18em}
+.reward,.cold,.chapters,.mini{background:#0b2331;color:#fff3d9;font-family:var(--serif)}
+.chapterArt{position:absolute;inset:0;background-size:cover;filter:saturate(1.05)}
+.cold .chapterArt:after,.reward .chapterArt:after,.chapters .chapterArt:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#061c29fa,#071e30cb 44%,#07182e22 89%)}
+.inkStart,.prize{width:56%;justify-self:start;position:relative;left:7%;padding:2.4cqw 0}
+.cold h2,.prize h2{font-size:4.4cqw;font-weight:500;margin:1cqw 0}
+.cold .faint,.cold p,.prize p{font-size:max(1.77cqw,13px);line-height:1.7}
+.cold .row,.prize .row{justify-content:flex-start;margin-top:2cqw}
+.cold button,.prize button,.mini button,.chapterInk button{border-radius:3cqw;min-height:max(4.1cqw,33px);font-size:max(1.53cqw,12px)}
+.prize{animation:arrival .64s ease-out}
+@keyframes arrival{from{opacity:0;transform:translateY(3cqw)}}
+.chapters{display:grid;grid-template-columns:36% 64%;place-items:stretch}
+.chapters aside{background:linear-gradient(135deg,#193240,#0d2230);padding:3cqw 2cqw 1cqw;display:flex;flex-direction:column;border-right:1px solid #dfc3876e}
+.chapters aside .cap{letter-spacing:.08em;padding:0 1cqw 1.5cqw}
+.chapters aside button{position:relative;text-align:left;border:0;background:none;box-shadow:none;border-radius:0;padding:.5cqw 1cqw;flex:1;border-top:1px solid #d0c99730;font-size:max(1.56cqw,12px);letter-spacing:.015em}
+.chapters aside button span{font-family:Georgia;color:#d8bc7f;letter-spacing:.1em;padding-right:1cqw}
+.chapters aside button em{float:right;color:#f5d391;font:normal 1.44cqw Georgia}
+.chapters aside .later{opacity:.59}
+.chapters aside .chosen,.chapters aside button:hover{background:linear-gradient(90deg,#efc77927,transparent);color:#ffe8ad;box-shadow:inset .25cqw 0 #fcdc99}
+.chapters aside .skills{color:#ffde99}
+.chapters .cross,.mini .cross{min-width:4.6cqw;min-height:4.6cqw;font-size:2.8cqw;right:2cqw;top:1.5cqw;padding:0}
+.chapters article{position:relative;min-height:0;display:flex;align-items:center}
+.chapters .chapterArt:after{background:linear-gradient(0deg,#081d29fa,#091d2ed9 58%,#1b202f47),linear-gradient(90deg,#061a2994,transparent)}
+.chapterInk{position:relative;padding:3cqw 3.7cqw;width:100%;max-height:100%;overflow:auto}
+.chapterInk h2{font-weight:500;font-size:3.35cqw;margin:.9cqw 0 .5cqw;color:#fff2ce}
+.chapterInk p{font-size:max(1.62cqw,12px);line-height:1.55;color:#ffe9c2;letter-spacing:.02em;margin:.45cqw 0 1.3cqw}
+.it{font:500 max(1.57cqw,12px)/1.98 'Microsoft YaHei',sans-serif;color:#d0d8d5;letter-spacing:.02em}
+.it i{display:inline-block;width:2.45cqw;color:#e8d197;font-style:normal}
+.it.here{color:#ffe29b;font-weight:bold}
+.chapterInk .gain{margin:1.05cqw 0 1.6cqw;border-top:1px solid #ffeabe4d;color:#f5d69e;padding-top:1cqw;font-size:max(1.45cqw,12px)}
+.chapterInk .row{justify-content:flex-start}
+.chapterInk .link{font-size:max(1.44cqw,12px)}
+.skillsList,.neighborGrid{display:grid;grid-template-columns:1fr 1fr;gap:1.7cqw;margin:2cqw 0;text-align:left}
+.skillsList>div{padding:1.4cqw;background:#f8fae90b;border-radius:1cqw}
+.skillsList small,.neighborGrid small{color:#d4dfdf;font-size:max(1.3cqw,11px)}
+.meter{height:.6cqw;background:#5a6a72;margin:.9cqw 0}
+.meter i{display:block;background:#e9bd73;height:100%}
+.neighborGrid{grid-template-columns:repeat(3,1fr);gap:1cqw}
+.neighborGrid button{padding:0 0 1.2cqw;overflow:hidden;letter-spacing:0}
+.neighborGrid strong,.neighborGrid small{display:block;margin:.6cqw}
+.neighborGrid button div{color:#edca8e;font-size:max(1.24cqw,11px)}
+.miniArt{display:block;width:100%;height:12cqw;background-size:auto 400%;margin-bottom:1cqw}
+.mini{background:radial-gradient(ellipse at top,#1c4652,#061a2af7)}
+.mini section{width:94%;text-align:center}
+.mini section>.cap{font-size:max(1.8cqw,14px)}
+.mini p{font-size:max(1.68cqw,13px);margin:.5cqw 0 1.35cqw;line-height:1.58}
+.playboard{display:grid;place-items:center;position:relative;min-height:14cqw}
+.mini button{padding-inline:2.2cqw}
+.mini #feedback{font:500 max(1.42cqw,12px)/1.4 sans-serif;min-height:2.5cqw;margin:1cqw;color:#f6d799}
+.fogWord,.paperSlip{font:500 2.6cqw/1.5 var(--serif);background:#f8e8c6;color:#54382a;box-shadow:0 1cqw 3cqw #07101455;width:64cqw;height:19cqw;display:grid;place-items:center;position:relative;overflow:hidden;border-radius:.45cqw}
+.paperSlip{width:48cqw;height:13cqw;transform:rotate(-2deg);letter-spacing:.1em;border:.68cqw double #cbab7a}
+.fogWord canvas,#canal{touch-action:none;cursor:pointer}
+#canal{position:static;width:78cqw;height:auto;border:1px solid #d6b07570;border-radius:.8cqw}
+.trays{display:flex;gap:3cqw}
+.trays>div{opacity:.45;font-size:1.6cqw}
+.trays .hot{opacity:1;color:#ffce77}
+.trays i{display:block;width:11cqw;height:6cqw;border-radius:50%;background:repeating-linear-gradient(105deg,#0000 0 16%,#ffddb266 17% 20%),radial-gradient(ellipse at 40% 30%,#ffdf85,#ce722f 65%,#884621);margin:.8cqw auto}
+.hot i{box-shadow:0 0 3cqw #ffae4b6e}
+.gauge{height:3cqw;width:62cqw;background:linear-gradient(90deg,#547b92,#bf453a);position:relative;margin:2.8cqw 0 1cqw;border-radius:5cqw}
+.gauge b{position:absolute;left:calc(var(--pos) - 9%);width:18%;height:100%;background:#ffdd7c}
+.gauge em{position:absolute;left:var(--heat);top:-30%;height:160%;width:.58cqw;border-radius:3px;background:#fff;box-shadow:0 0 6px #261708}
+.chimes{display:flex;gap:2.3cqw}
+.chimes button{height:10cqw;width:9cqw;border-radius:0 0 5cqw 5cqw;font-size:2.5cqw}
+.raygrid{width:30cqw;height:30cqw;position:relative;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr)}
+.raygrid button,.raygrid i{background:#ffffff07;border-radius:0;border:1px solid #73a0bc3d;box-shadow:none;font:400 4cqw/1 serif;color:#bacad0;padding:0;min-height:0}
+.raygrid svg{position:absolute;inset:0;width:100%;height:100%;color:#ffcf6f;filter:drop-shadow(0 0 4px #fdb24a);pointer-events:none;overflow:visible}
+.raygrid.water svg{color:#8edff5}
+.raygrid:before,.raygrid:after{content:"✦";position:absolute;left:-4.8cqw;top:1.8cqw;color:#fbd379;font-size:3cqw}
+.raygrid:after{content:"◎";left:auto;top:auto;right:-4.8cqw;bottom:1.8cqw}
+.raygrid .glowKey{box-shadow:inset 0 0 0 2px #fddb92;background:#b0906a3d}
+.switches{display:flex;position:relative;width:70cqw}
+.switches button{width:25%;padding:0 0 .7cqw;position:relative;border-radius:.3cqw}
+.switches svg{display:block;width:100%;height:auto;stroke:#d9b793;stroke-width:3;fill:none}
+.rSignal{position:absolute;right:0;top:12%;width:1.6cqw;height:1.6cqw;border-radius:50%;background:#fff8b7;box-shadow:0 0 1cqw #ffbd45}
+.rSignal.down{top:61%}
+#car{position:absolute;top:16%;left:0;font-size:3cqw;line-height:1;transform:translate(-50%,-50%);color:#eb6545;pointer-events:none}
+.pastWords{width:76cqw;height:12cqw;position:relative;background:linear-gradient(170deg,#4c8e9b,#fdcc8f 65%,#73552e 66%,#9b803c 73%,#c9a359);border:.7cqw solid #684631;border-radius:2cqw;overflow:hidden}
+.pastWords b{position:absolute;left:36%;height:100%;width:28%;background:#fff2c334;border-inline:.4cqw solid #ffe5a1}
+.pastWords i{position:absolute;top:50%;font:600 3.4cqw var(--serif);color:#402518;transform:translate(-50%,-50%)}
+@media(max-width:620px),(max-height:425px){
+ .chapters aside button{min-height:0}
+ .chapterInk{padding:1.3cqw 3.1cqw}
+ .chapterInk h2{font-size:3cqw}
+ .chapterInk p{line-height:1.45}
+ .chapterInk .it{line-height:1.8}
+ .mini .cross,.chapters .cross,.box .cross{min-width:32px;min-height:32px;font-size:19px}
+ nav button{font-size:12px;min-height:35px}
+ #talents{left:21%}
+ .prize,.inkStart{width:66%}
+ .chimes button{font-size:16px}
+ .mini .row{gap:1cqw}
+ #area small{font-size:11px}
+}
 </style></head>
 <body><main id="game">
 <canvas id="land" width="1200" height="675"></canvas>
 <div id="pins"></div>
-<div id="hud"><div id="area"></div><nav></nav><div id="control"><button data-key="l" aria-label="向左">◀</button><button data-key="r" aria-label="向右">▶</button><span>按住行走　·　轻触微光</span></div><div id="action"></div></div>
+<div id="hud" hidden><div id="area"></div><nav></nav><div id="talents"></div><div id="control"><button data-key="l" aria-label="向左">◀</button><button data-key="r" aria-label="向右">▶</button><span>按住行走　·　轻触微光</span></div><div id="action"></div></div>
 <div id="front"></div><div id="toast" role="status"></div>
 </main>
 <script>
-const pics=["towns.webp", "1.webp", "2.webp", "3.webp", "4.webp", "globe.webp", "root.webp", "walk.webp", "atlas.webp", "sun.webp", "lane.webp", "fog.webp", "rail.webp", "light.webp", "cover.webp", "hearth.webp", "motions.webp", "express.webp", "baibai.webp"];
+const pics=["towns.webp", "1.webp", "2.webp", "3.webp", "4.webp", "globe.webp", "root.webp", "walk.webp", "atlas.webp", "sun.webp", "lane.webp", "fog.webp", "rail.webp", "light.webp", "cover.webp", "hearth.webp", "motions.webp", "express.webp", "baibai.webp", "tide.webp", "stride.webp", "night.webp", "reach.webp", "cast.webp"];
 // 地点按画面从左至右排列。第三列为交互名，第四列为场景内演出。
 const places=[
  ['昱城','八月 · 把日子过回来',[
@@ -373,7 +490,7 @@ const years=[
 const $=id=>document.getElementById(id), g=$('land').getContext('2d',{alpha:false})
 const images=pics.map((src,index)=>{
  const im=new Image()
- im.fetchPriority=[14,15,7].includes(index)?'high':[0,3,8,17,18].includes(index)?'auto':'low'
+ im.fetchPriority=[21,19,7].includes(index)?'high':[0,3,8,17,18].includes(index)?'auto':'low'
  let count=0,timer
  function load(){
   clearTimeout(timer)
@@ -389,7 +506,7 @@ const images=pics.map((src,index)=>{
  load()
  return im
 })
-function neededImage(){return s.zone<10?s.zone>>1:s.zone>=26?15:10+((s.zone-10)>>2)}
+function neededImage(){return s.zone<10?s.zone>>1:s.zone>=30?19:s.zone>=26?15:10+((s.zone-10)>>2)}
 function retryMissing(){
  images.forEach((im,i)=>{if(im.complete&&!im.naturalWidth)im.src=pics[i]+'?again='+Date.now()})
 }
@@ -409,7 +526,7 @@ function glow(x,y,r,col='255,183,60',alpha=.8){
 function star(x,y,size,c){rect(x-size,y-1,size*2,3,c);rect(x-1,y-size,3,size*2,c)}
 const particles=Array.from({length:95},()=>[Math.random()*1200,Math.random()*675,Math.random(),Math.random()*6.28])
 function scenery(n,t){
- let im=images[n>=26?15:n<10?n>>1:10+((n-10)>>2)]
+ let im=images[n>=30?19:n>=26?15:n<10?n>>1:10+((n-10)>>2)]
  if(!im.complete||!im.naturalWidth)return
  let mid=im.height/(n<10?2:4)
  g.drawImage(im,0,mid*(n<10?n%2:(n-10)%4)+4,im.width,mid-8,-cam,0,W,675)
@@ -417,7 +534,7 @@ function scenery(n,t){
  if(night)rect(0,0,1200,675,'#241b526e')
  if(n===0){
   const lit=[s.done.bed||s.done.wash||s.done.mirror||s.done.desk,s.done.food,s.letter,s.done.train,s.visited[1]]
-  places[0][2].filter(a=>!a[2].startsWith("link")).forEach(([p],i)=>{
+  places[0][2].filter(a=>["home","food","mail","train","gate"].includes(a[2])).forEach(([p],i)=>{
    if(!lit[i]&&!night)return
    const x=p*scale-cam,y=[415,439,451,409,389][i]
    glow(x,y,90,'255,191,69',.53)
@@ -460,14 +577,16 @@ function scenery(n,t){
    else oval(x,y,2*r,2*r,'rgba(255,238,147,'+alpha+')')
   }
  }
- air(n,t);weatherLayer(n,t)
+ air(n,t);weatherLayer(n,t);sceneLife(n,t)
  let sh=g.createLinearGradient(0,0,0,675)
  sh.addColorStop(0,'#04182e50');sh.addColorStop(.25,'#04182e00');sh.addColorStop(.83,'#04182e00');sh.addColorStop(1,'#05172aa0');rect(0,0,1200,675,sh)
 }
 function frame(ms){
  requestAnimationFrame(frame)
- if(document.hidden||['origin','title','atlas','paintings'].includes(mode)||ms-lastTime<29)return
+ if(document.hidden||['origin','title','atlas','paintings','chapters','reward'].includes(mode)||ms-lastTime<29)return
  const dt=Math.min(.06,(ms-lastTime)/1000);lastTime=ms;time+=dt
+ if(mode==='play'){playTick?.(dt);return}
+ if(reachShot&&time-reachShot.at>1.07){const fn=reachShot.then;reachShot=null;fn();return}
  const title=mode==='title',n=title?0:s.zone
  walking=false
  if(mode==='walk'){
@@ -475,13 +594,13 @@ function frame(ms){
   let delta=move||Math.sign((goal?.x??s.x)-s.x)
   if(delta||goal){
    if(delta)dir=delta
-   const step=dt*25
+   const step=animateStep(dt,delta)
    if(goal&&Math.abs(s.x-goal.x)<=step){
     const item=goal.item;s.x=goal.x;goal=null;save()
-    if(item)interact(item)
+    if(item)act(item)
    }else{
     s.x=clamp(s.x+delta*step,2.8,97.2);walking=true
-    let before=Math.floor(phase/Math.PI);phase+=dt*12
+    let before=Math.floor(phase/Math.PI);phase+=step*scale*2*Math.PI/208
     if(Math.floor(phase/Math.PI)!==before)sound(43,.065,.04)
    }
   }
@@ -494,7 +613,8 @@ function frame(ms){
  if(title){player(895,606,-1,false,false,1.36);return}
  player(s.x*scale-cam,[609,616,618,582,594,604,600,586,606,610][s.zone]||613,dir,walking)
  foreground(n,time)
- if(mode==='walk')positionPins()
+ if(!walking)velocity=0
+ if(mode==='walk'){positionPins();gatherPassing()}
 }
 let ac,mix,beat=0
 function audio(){
@@ -537,11 +657,12 @@ function timeline(i=0){
  }
  if(im.naturalWidth)paint();else im.addEventListener('load',paint,{once:true})
 }
-function postcard(){
+function postcard(group=false){
  const n=s.zone
  let line=(s.journal.slice().reverse().find(([l])=>l==='手记 · '+places[n][0])||[])[1]
  if(!line)line=!s.born?'这一页从我自己开始。':n===9?'这一段路，是我带着小衡走过来的。':n===5?'走到最深的地方，又见到了天空。':'今天，我和小衡一起走到了这里。'
- if(s.born){flashUntil=time+1.5;scenery(n,time);player(s.x*scale-cam,605,dir,false);foreground(n,time)}
+ if(group===true){poseGroup();line='河灯节 · 今天，谁也不用替谁签收。'}
+ else if(s.born){flashUntil=time+1.5;scenery(n,time);player(s.x*scale-cam,605,dir,false);foreground(n,time)}
  panel('把这一刻留在昱城',()=>'<canvas id="print" width="1200" height="795"></canvas><div class="faint">只保存在本机。可以改写下方题字。</div><input id="caption" maxlength="26" aria-label="明信片题字">'+row(btn('存为图片',()=>{
   const a=document.createElement('a')
   a.href=$('print').toDataURL('image/png');a.download='昱城明信片-'+places[n][0].replace(' · ','-')+'.png';if(window.YuCards)YuCards.save(a.href);else a.click()
@@ -600,7 +721,7 @@ async function showCard(id){
 }
 
 const front=$('front'),hud=$('hud'),pins=$('pins'),slot='YuCity.letters.1'
-const fresh=()=>({edition:3,zone:0,x:43,visited:{0:true},done:{},quiet:false,letter:false,bound:false,center:'',journal:[],choices:{}})
+const fresh=()=>({edition:4,zone:0,x:43,visited:{0:true},done:{},quiet:false,letter:false,bound:false,center:'',journal:[],choices:{}})
 let s=fresh(),started=false,mode='title',handlers=[],notice,storage=true,closest=null,advance
 try{let data=JSON.parse(localStorage.getItem(slot));if(data?.visited){started=true;s=data}}catch{storage=false}
 function save(){
@@ -615,7 +736,7 @@ function clean(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').re
 function btn(label,fn,cl=''){return '<button class="'+cl+'" data-f="'+(handlers.push(fn)-1)+'">'+label+'</button>'}
 function row(...arr){return '<div class="row">'+arr.join('')+'</div>'}
 function state(m){
- silence();game.dataset.mode=m;mode=m;goal=null;move=0;advance=null;handlers=[];front.innerHTML=''
+ silence();playTick=null;arcKey=null;reachShot=null;game.dataset.mode=m;mode=m;goal=null;move=0;advance=null;handlers=[];front.innerHTML=''
  hud.hidden=pins.hidden=m!=='walk'
  $('toast').textContent=''
 }
@@ -637,6 +758,8 @@ function talk(label,lines,after=walk){
   if(sep>0&&sep<9){who=str.slice(0,sep);str=str.slice(sep+1)}
   let face=/小昱/.test(who)?expression(str):-1
   front.innerHTML='<button class="veil dialog" data-next><b>'+who+'</b><span>'+str+'</span><small>'+i+' / '+a.length+'　 继续　▸</small></button>'
+  let actor=who.startsWith('许姨')?0:who.startsWith('陈师傅')?1:who.startsWith('阿禾')?2:-1
+  if(actor>=0){front.firstChild.classList.add('withFace');front.firstChild.prepend(castFace(actor))}
   if(face>=0){let box=front.firstChild;box.classList.add('withFace');box.prepend(sheetCanvas(17,face,'portrait'))}
  }
  advance=next;next()
@@ -645,12 +768,7 @@ const life=['polish','bulb','plan','bunk','breakfast','view','power','arrive','f
 const hasLife=()=>life.some(i=>s.done[i])
 const got=()=>layers.filter(k=>s.done[k]).length
 const recordCount=()=>Object.keys(s.done).length
-function objective(){
- if(s.tipsOff)return '轻点这里查看行程'
- if(s.zone>=10&&s.zone<26)return '物件 '+trailCount(s.zone)+'　·　'+(won(s.zone-10)?'已盖章':trails[s.zone-10][2])
- return nextStep()[0]
-}
-
+function objective(){return nextStep()[0]}
 function zone(n,x=48){
  if(need(n)){locked(n);return}
  if(s.sealed&&oldLand(n)){gateChoice();return}
@@ -663,17 +781,19 @@ function zone(n,x=48){
  walk();chord();toast(places[n][1])
 }
 function walk(){
+ if(started&&s.formed&&checkChapter())return
  state('walk');save();token=-1;closest=null
  let n=s.zone
  shown=visible(n)
- $('area').innerHTML='<b>'+places[n][0]+'</b><small>'+calendar()+'</small><div>'+objective()+'</div>'
- hud.querySelector('nav').innerHTML=btn('地图',map)+btn('附近',nearby)+btn('手账',book)+(s.born?btn('小衡',pocket):'')+btn('菜单',menu)
+ hudPage()
+ const q=nowQuest()
+ if(q.id==='bind'&&got()<3)q.id=layers.find(t=>!s.done[t])
  pins.innerHTML=shown.map(point=>{
   let [x,label,id]=point
   if(id.startsWith('task')&&won(n-10))label='✓ '+label;
   if(id==='train'&&s.done.train)label='乘车去沈阳'
-  if(id==='mail'&&s.letter)label=s.bound?'回信':'绿邮筒'
-  return btn(label,()=>travel(point),'pin'+(s.done[id]?' seen':'')+(id.startsWith('task')?' taskPin':''))
+  if(id==='mail'&&s.letter)label=s.bound&&(s.previousTrip||flag('shore'))?'回信':'绿邮筒'
+  return btn(label,()=>travel(point),'pin'+(q.id===id&&q.n===s.zone?' storyPin':'')+(s.done[id]?' seen':'')+(id.startsWith('task')?' taskPin':''))
  }).join('')
  cam=Math.round(clamp(s.x*scale-600,0,W-1200));positionPins()
 }
@@ -701,7 +821,7 @@ function toggle(){
  walk()
 }
 function menu(){
- panel('散步菜单',()=>'<p class="faint">'+(storage?'进度已在本机保存':'存档不可用，请不要刷新')+'</p>'+row(btn('继续',walk,'gold'),btn('下一站',guide),btn(s.quiet?'静音中':'声音',toggle),btn(s.noVoice?'开启原话朗读':'关闭原话朗读',()=>{s.noVoice=!s.noVoice;save();menu()}),btn('四季与日常',almanac),btn('拍照',postcard),btn('散步册',()=>trailGuide()),btn('玩法',help),btn('双城图',map),btn('回标题',title))+'<p>'+btn('重新开始',()=>ask('重走这段路？','这会清除本机本作的进度和手写记录。',[['保留进度',walk],['清空并开始',()=>{gallery('clear').catch(()=>{});s=fresh();started=false;enter()}]]),'link')+'</p>')
+ panel('散步菜单',()=>'<p class="faint">'+(storage?'进度已在本机保存':'存档不可用，请不要刷新')+'</p>'+row(btn('继续',walk,'gold'),btn('章节',guide),btn('我的成长',growth),btn('街坊来信',neighbors),btn(s.quiet?'静音中':'声音',toggle),btn(s.noVoice?'开启原话朗读':'关闭原话朗读',()=>{s.noVoice=!s.noVoice;save();menu()}),btn('四季与日常',almanac),btn('拍照',postcard),btn('散步册',()=>trailGuide()),btn('玩法',help),btn('双城图',map),btn('回标题',title))+'<p>'+btn('重新开始',()=>ask('重走这段路？','这会清除本机本作的进度和手写记录。',[['保留进度',walk],['清空并开始',()=>{gallery('clear').catch(()=>{});s=fresh();started=false;enter()}]]),'link')+'</p>')
 }
 function book(){
  panel('小昱的手账',()=>'<div class="faint">最近的写在最前　·　'+recordCount()+' / '+Object.keys(notes).length+' 段回忆</div><div class="book">'+
@@ -727,7 +847,7 @@ function mail(){
    s.letter=true;s.journal.push(['六月来信','一号想让以后的小昱看见她。信封里还夹着一张白纸。']);walk()
   });return
  }
- if(!hasLife()){ask('第二张纸','先去过一会儿今天。吃点东西，回家看看，或去车站整理行李。',[['去小馆',()=>{walk();travel(places[0][2][1])}],['回家',()=>zone(6,9)],['去车站',()=>{walk();travel(places[0][2].find(p=>p[2]==='train'))}]]);return}
+ if(!hasLife()&&!flag('shore')&&!s.bound){ask('第二张纸','先去过一会儿今天。吃点东西，回家看看，或去车站整理行李。',[['去小馆',()=>{walk();travel(places[0][2][1])}],['回家',()=>zone(6,9)],['去车站',()=>{walk();travel(places[0][2].find(p=>p[2]==='train'))}]]);return}
  if(!s.bound){ask('邮筒下面','白纸背面的字透了出来。<br>「六月的记录收在树根下面。」<br>邮筒背后，石阶一层层亮起来。',[['去地下档案馆',()=>zone(7,13)],['先去旧城看看',()=>zone(1,51)],['带小衡去集印',()=>trailGuide()],['再走走',walk]]);return}
  answer()
 }
@@ -775,10 +895,12 @@ function sit(){
 }
 function interact(point){
  const [x,name,id,lines,n,dest]=point
- if(special(id))return
+ if(id.startsWith('job')){runJob(+id.slice(-1));return}
+ if(id==='closed'){ask('休息半日','阿禾帮忙把牌子翻过来。',[['睡到明早',()=>{newDay();changeHour();zone(6,25)}],['歇到傍晚',()=>{s.clock=150;changeHour();walk()}]]);return}
+ if(chapterAction(id)||special(id))return
  if(id==='decorate'){roomStyle();return}
  if(id.startsWith('task')){task(s.zone-10);return}
- if(id==='power'&&s.tomorrow?.[1]){talk('侧袋','小昱：这回带了充电器！|小衡靠在插座旁边。她终于把那片田拍了下来。',()=>record('power','回程，手机充满了电。'));return}
+ if(id==='power'&&(s.tomorrow?.[1]||jobStage(1)===4)){talk('侧袋','小昱：这回带了充电器！|小衡靠在插座旁边。她终于把那片田拍了下来。',()=>record('power','回程，手机充满了电。'));return}
  if(id==='train'&&s.tomorrow?.[1]){zone(19,15);return}
  if(n!==undefined){zone(n,dest);return}
  if(id==='key'){gateChoice();return}
@@ -843,14 +965,14 @@ document.addEventListener('click',e=>{
  el.blur();sound(74,.15,.042)
  if(el.hasAttribute('data-next'))advance?.()
  else if(el.hasAttribute('data-f'))handlers[el.dataset.f]?.()
- else if(el.hasAttribute('data-use')&&closest)interact(closest)
+ else if(el.hasAttribute('data-use')&&closest)act(closest)
 })
 $('land').addEventListener('click',e=>{
  if(mode!=='walk')return
  audio();let r=$('land').getBoundingClientRect()
  const flip=rotated(),factor=(flip?r.height:r.width)/1200
  const worldX=cam+(flip?e.clientY-r.top:e.clientX-r.left)/factor,worldY=(flip?r.right-e.clientX:e.clientY-r.top)/factor
- const j=finds[s.zone]?.findIndex(([x,y],k)=>!found(s.zone,k)&&Math.hypot(x*scale-worldX,y*6.75-worldY)<Math.max(28,21/factor))
+ const j=finds[s.zone]?.findIndex(([x,y],k)=>!found(s.zone,k)&&Math.hypot(x*scale-worldX,y*6.75-worldY)<Math.max(28,21/factor)*(foundCount()>=8?2:1))
  if(j>=0){discover(s.zone,j);return}
  goal={x:clamp(worldX/scale,2.8,97.2)}
 })
@@ -867,6 +989,7 @@ window.onkeydown=e=>{
  if([' ','arrowleft','arrowright'].includes(k))e.preventDefault()
  if(e.repeat)return
  if(k==='escape'){yuBack();return}
+ if(arcKey){arcKey(k);return}
  if(mode==='origin'&&[' ','enter'].includes(k)){front.querySelector('.readActions button.gold')?.click();return}
  if(mode==='title'&&[' ','enter'].includes(k)){enter();return}
  if(mode==='talk'&&[' ','enter','e'].includes(k)){advance();return}
@@ -877,7 +1000,7 @@ window.onkeydown=e=>{
  if(k==='j')book()
  if(k==='p')postcard()
  if(['e',' ','enter'].includes(k)){
-  if(closest)interact(closest)
+  if(closest)act(closest)
   else travel(shown.reduce((a,b)=>Math.abs(a[0]-s.x)<Math.abs(b[0]-s.x)?a:b))
  }
 }
@@ -913,8 +1036,10 @@ function player(x,y,d,m,old=false,zoom=1){
  const H=(old?189:211)*zoom
  oval(x,y,36*zoom,7,'#160b226b')
  if(old){g.globalAlpha=.86;glow(x,y-92,115,'255,227,139',.32)}
+ if(!old&&reachShot&&images[22].naturalWidth){bendFrame(x,y,d,H);return}
  let scenePose=old||m||seated?-1:motion()
- if(scenePose>=0)drawCell(g,16,scenePose,x,y-H*.48+Math.sin(time*2),H,d)
+ if(m&&film)walkingFrame(x,y,d,H)
+ else if(scenePose>=0)drawCell(g,16,scenePose,x,y-H*.48+Math.sin(time*2),H,d)
  else drawSprite(g,pose,x,y+(m?-Math.abs(Math.sin(phase))*4:Math.sin(time*2)*1.15)-(seated?19:0),d,H)
  if(!old&&s.born)companion(x,y,d,m,seated)
  if(!old&&s.color)star(x-d*12,y-(seated?132:m?175:171),3,s.color)
@@ -940,19 +1065,16 @@ const seed=[
 ]
 function title(){
  state('title')
- front.innerHTML='<div class="veil skyTitle"><div class="ill"></div><canvas id="girl" width="384" height="512"></canvas><div class="heroText"><div class="kicker">✦　给 以 后 的 小 昱　✦</div><h1>小昱的世界</h1><div class="tagline">从一句问候，长成两座城。</div></div><div class="coverButtons">'+btn(!started?'翻开第一页　→':s.originStep!=null?'继续序章　→':s.formed?'继续散步　→':'翻开新序章　→',enter,'gold')+btn('怎么玩',help)+'</div></div>'
- vignette(front.querySelector('.ill'),14);$('girl').remove()
+ front.innerHTML='<div class="veil skyTitle"><div class="ill"></div><canvas id="girl" width="384" height="512"></canvas><div class="heroText"><div class="kicker">✦　双 城 物 语　 /　 04　✦</div><h1>小昱的世界</h1><div class="tagline">明 天 邮 局</div></div><div class="coverButtons">'+btn(!started?'拆开退信　→':s.originStep!=null?'继续序章　→':s.formed?(nowQuest().c===6?'继续生活　→':'继续第'+national[nowQuest().c]+'章　→'):'开始旅程　→',enter,'gold')+btn('怎么玩',help)+'</div></div>'
+ vignette(front.querySelector('.ill'),21);$('girl').remove()
 }
 function help(){
  const intro=mode==='title'
- panel('怎样游玩',()=>'<p>轻点地面，或按住左下角行走。街景里的点点萤光可以触碰，金色星光里藏着收藏。点「附近」能看到此处的每件事。</p><p>点左上角查看下一站。打开地图可以换街区、关上城门。到菜单里拍照、集印、换季，在手账里重听小昱的原话。</p><p class="faint">标注原话的片段使用合成朗读，可在菜单关闭。其他对白、信件和游乐园为游戏改编。进度与手记仅存本机。键盘支持方向键、空格和 Esc。</p>'+row(btn(intro?'回标题':'继续散步',intro?title:walk,'gold')))
+ panel('怎样游玩',()=>'<p>轻点地面，或按住左下角行走。街景里的点点萤光可以触碰，金色星光里藏着收藏。点「附近」能看到此处的每件事。</p><p>点左上角的章节目标查看进度和奖励，选择「去做这件事」可自动前往。金色信封标记主线。打开地图可以换街区、关上城门。到菜单里拍照、集印、换季，在手账里重听小昱的原话。</p><p class="faint">标注原话的片段使用合成朗读，可在菜单关闭。其他对白、信件和游乐园为游戏改编。进度与手记仅存本机。键盘支持方向键、空格和 Esc。</p>'+row(btn(intro?'回标题':'继续散步',intro?title:walk,'gold')))
  if(intro)front.querySelector('.cross').dataset.f=handlers.push(title)-1
 }
 let reviewing=false
-function enter(){
- if(started&&s.originStep==null&&s.formed){walk();return}
- started=true;reviewing=false;origin(s.originStep||0)
-}
+function enter(){firstPlay()}
 function origin(i){
  state('origin')
  if(!reviewing){s.originStep=i;save()}
@@ -1347,7 +1469,7 @@ function linkTrails(){
 
 function souvenirs(){
  const names=new Set(places.flatMap(p=>p[2].filter(a=>life.includes(a[2])||a[2].startsWith('thing')).map(a=>a[1])))
- return s.journal.filter(([k])=>names.has(k)||/^拾光|^手记|^明信片|^邮印|^向日葵|^两条街|^小衡的|^同一阵风/.test(k)).reverse()
+ return s.journal.filter(([k])=>names.has(k)||/^夜邮|^拾光|^手记|^明信片|^邮印|^向日葵|^两条街|^小衡的|^同一阵风/.test(k)).reverse()
 }
 function letterDesk(){
  const items=souvenirs()
@@ -1356,7 +1478,8 @@ function letterDesk(){
  const options=[['家里的灯','窗开着，衣服晾好了。我在这儿，等你回家。'],['自己的路','我带小衡出门了。走过的路，我会接着记。']]
  if(s.done.tree)options.push(['城里的树','我见过那时候的我了。她可以在树下再坐一会儿。'])
  panel('把回信寄给六月',()=>'<div class="faint">选一页，放进信封</div><div class="letter">'+clean(line)+'</div>'+row(btn('换一页 · '+items.length,()=>pickPage(items)),btn('再去走走',walk))+'<p class="faint">'+(s.tipsOff?'':routeHint()+'　')+(s.done.tree?'':'见过树下的自己，可再选一盏灯。')+'</p><p>第一盏灯，想挂在哪里？</p>'+row(...options.map(([label,t])=>btn(label,()=>{
-  panel('致六月的小昱',()=>'<div class="letter">在。我在。<br>'+(s.firstPage?'你留给我的那一页写着，'+clean(s.firstPage)+'<br>':'')+clean(line)+'<br>'+t+'<br>—— 八月的小昱</div>'+row(btn('投入邮筒',()=>{
+  panel('致六月的小昱',()=>'<div class="letter">在。我在。<br>'+(s.firstPage?'你留给我的那一页写着，'+clean(s.firstPage)+'<br>':'')+clean(line)+'<br>'+(flag('shore')?finalLine()+'<br>':'')+t+'<br>—— 八月的小昱</div>'+row(btn('投入邮筒',()=>{
+   if(flag('shore'))voyage().flags.sent=true
    s.center=label;s.tomorrow??={};s.tomorrow[options.findIndex(o=>o[0]===label)]=true;s.endings??={};s.endings[label]=true;s.journal.push(['寄往六月 · '+label,line+' '+t]);save();chord()
    talk('昱城','邮筒里传来很轻的一响。街上的灯一盏接一盏，顺着河岸亮过去。|小昱：小衡，帮我看看，信掉下去了吗？|他歪着头。她也歪着头。一大一小对着投信口看了半天。|小昱：算了，明天再来看。回家喽。',()=>afterLetter(label))
   },'gold'),btn('换个地方',letterDesk)))
@@ -1366,6 +1489,7 @@ function pickPage(items){
  panel('夹一页进信里',()=>'<div class="book">'+items.map(([label,t])=>btn('<b>'+clean(label)+'</b>　'+clean(t),()=>{s.letterItem=[label,t];save();letterDesk()},'pageChoice')).join('')+'</div>'+row(btn('回信',letterDesk)))
 }
 function afterLetter(label){
+ if(checkChapter())return
  const k=['家里的灯','自己的路','城里的树'].indexOf(label)
  s.endings=s.endings||{};s.endings[label]=true;save()
  ask('第二天 · '+label,[
@@ -1505,7 +1629,7 @@ function sheetCanvas(j,k,css){
 const seasons=['春','夏','秋','冬'],phases=['晨光','午后','薄暮','夜晚']
 const season=()=>(1+Math.floor((s.day||0)/3))%4,period=()=>Math.floor((s.clock||0)/75)%4
 const isRail=()=>[9,18,19,20,29].includes(s.zone)
-const outdoor=n=>[0,1,2,3,5,10,14,16,19,24,25,27,28,29].includes(n)
+const outdoor=n=>[0,1,2,3,5,10,14,16,19,24,25,27,28,29,31,33].includes(n)
 function climate(){
  if([3,16].includes(s.zone))return '雨'
  let index=((s.day||0)*3+period())%7
@@ -1519,7 +1643,7 @@ function newDay(){
 function changeHour(){
  if(s.clock>=300)newDay()
  if(['雨','雪'].includes(climate())&&s.plot)s.plot.wet=true
- if(mode==='walk')$('area').querySelector('small').textContent=calendar()
+ if(mode==='walk')hudPage()
  save()
 }
 function tickDay(dt){
@@ -1617,13 +1741,13 @@ function motion(){
  if(s.zone===21)return 3
  if([24,27].includes(s.zone))return 2
  if(s.zone===26||s.zone===12||s.snuggled&&s.zone===6)return 1
- if([19,28,29].includes(s.zone)||s.zone===2&&s.tomorrow?.[2])return 0
+ if([19,28,29,31,33].includes(s.zone)||s.zone===2&&s.tomorrow?.[2])return 0
  return -1
 }
 function companion(x,y,d,m,seated){
  let rest=s.snuggled&&[6,12].includes(s.zone)||seated
  let k=rest?6:s.vest?7:isRail()?4:s.zone===13?5:3
- let posX=x+d*(seated?36:19),posY=y-(seated?100:m?112:110)
+ let posX=x+d*(seated?36:m?-28:19),posY=y-(seated?100:m?96:110)
  if(!m&&motion()===1){posX=x+d*55;posY=y-48}
  if(!m&&[4,5].includes(motion())){posX=x-d*27;posY=y-86}
  g.save();g.translate(posX,posY+Math.sin(time*3)*(m?4:1.5));g.rotate(Math.sin(time*(isRail()?6:2))*(rest?.02:.11))
@@ -1722,32 +1846,720 @@ function seasonal(){
  })
 }
 
+// 章内的动作由旧城和新地图共用，存档只保存已发生的事。
+const chapters=[
+ ['白袜子与退信','给六月写的回信，怎么会比我先到？','小衡的耳朵','点「寻物」，小衡会用光圈告诉你，附近还藏着什么。',26],
+ ['夜班邮差','屋顶漏雨。今天只够先救一袋东西。','邮局重新开门','街坊开始来寄信。打开「街坊」能接下三桩独立的委托。',30],
+ ['不停站的列车','一辆总在绕圈的车，一名不肯下车的乘客。','沿河快车','按住方向键会跑起来。沿河高架桥上可以再调度列车。',31],
+ ['门的两边','我得回那座城，才能知道发生了什么吗？','灯塔的钥匙','塔顶开放。能在灯室里拨动日光，改变整座城的时刻。',32],
+ ['替我签收的人','三个人都叫小昱。谁有资格拆开这封信？','纸船码头','河灯节开幕。码头有夜航挑战，小衡也有自己的座位。',33],
+ ['在吗','过去的我有个问题。现在，我能亲口回答了。','明天的住址','不必重新开始。可以再寄一封，看看另外两种明天。',0]
+]
+const voyage=()=>s.post??={flags:{},choices:{},jobs:{},bonds:{},puzzles:{}}
+const flag=k=>!!voyage().flags[k], decision=k=>voyage().choices[k]
+const completed=()=>voyage().completed||0
+const branchHome=()=>decision('sack')==='bread'
+const quietPath=()=>decision('door')==='quiet'
+const national=['一','二','三','四','五','六']
+function route(a=branchHome(),b=quietPath()){
+ return [
+ // 名字、地图、既有交互或新物件、物件横坐标、达成条件
+ [['从窗边拿起白袜子',6,'sock',53,s.born||s.visited[26]],['做好小衡，听听他的名字',26,'make',48,s.born],['拆开绿色邮筒里的信',0,'mail',46.5,s.letter],['擦开邮局玻璃上的水汽',30,'mist',42,flag('mist')]],
+ [['取下两只淋雨的邮袋',30,'sack',68,decision('sack')],[a?'替小馆照看一炉面包':'给院子里的种子挡雨',a?13:10,'rescue',43,flag('rescue')],['去主街找黄铜齿轮',0,'cog',59,flag('cog')],['重启分拣台',30,'sorter',83,flag('sorter')]],
+ [['到候车室找七号检票口',18,'seven',56,flag('seven')],['把环线改成靠站线',31,'rails',46,flag('rails')],['追上车窗里那封信',20,'chase',39,flag('chase')],['问问最后一位乘客',31,'rider',77,decision('seat')]],
+ [['读懂乘客留下的纸条',22,'doorNote',41,decision('door')],[b?'找回书里夹着的半句话':'在左街听见前半句',b?22:2,'halfA',b?58:38,flag('halfA')],[b?'在家里找回另一半':'到右街，听完另一半',b?6:3,'halfB',b?61:42,flag('halfB')],['在旧邮局拼回原句',23,'proof',55,decision('reply')]],
+ [['到灯塔底下找值班簿',32,'register',24,flag('register')],['转动棱镜，照亮签名',32,'beam',50,flag('beam')],['进档案馆，装订三页记录',7,'bind',90,s.bound],['请签收人把话说完',32,'ink',78,decision('ink')]],
+ [['在河边给纸船写个地址',33,'boat',28,decision('boat')],['送纸船穿过桥洞',33,'river',50,flag('river')],['在对岸收下六月的答复',33,'shore',79,flag('shore')],['把真正的回信投进绿色邮筒',0,'mail',46.5,flag('sent')]]
+ ]
+}
+function nowQuest(){
+ const list=route(),chapter=list.findIndex(steps=>steps.some(p=>!p[4]))
+ if(chapter<0)return {c:6,k:4,label:'继续生活 · 去河边看灯',n:33,id:'festival',x:54}
+ const k=list[chapter].findIndex(p=>!p[4]),[label,n,id,x]=list[chapter][k]
+ return {c:chapter,k,label,n,id,x}
+}
+function nextStep(){
+ const q=nowQuest()
+ return [q.label,follow]
+}
+const postPoint=(n,id)=>places[n][2].find(x=>x[2]===id)
+function follow(){
+ const {n,id,c}=nowQuest()
+ if(c===6){zone(33,49);return}
+ if(c===3&&oldLand(n)&&s.sealed){switchPath();return}
+ if(id==='bind'&&got()<3){leadTo(7,layers.find(v=>!s.done[v]));return}
+ leadTo(n,id)
+}
+function leadTo(n,id){
+ const point=postPoint(n,id)
+ if(!point){walk();return}
+ if(s.zone!==n)zone(n,clamp(point[0]-9,6,90));else walk()
+ if(mode==='walk'&&s.zone===n&&shown.includes(point))travel(point)
+}
+function postNeed(n){
+ const c=nowQuest().c
+ if(n===30&&!s.letter)return '先从绿色邮筒里拆出六月的信'
+ if(n===31&&!flag('seven'))return '第三章，在七号检票口接过铜哨'
+ if(n===32&&c<4)return '第四章结束后，塔门才会打开'
+ if(n===33&&c<5)return '第五章结束后，河灯节才会开幕'
+ return ''
+}
+function finishPost(key,entry,value){
+ const v=voyage()
+ if(value)v.choices[key]=value
+ if(!flag(key)){v.flags[key]=1;s.journal.push(['夜邮 · '+places[s.zone][0],entry])}
+ save();chord();walk()
+ if(mode==='walk'){const q=nowQuest();toast('✓　'+entry+'　·　'+q.k+' / 4')}
+}
+function checkChapter(){
+ const q=nowQuest()
+ if(q.c<=completed())return false
+ const i=completed(),data=chapters[i]
+ voyage().completed=i+1
+ s.journal.push(['第'+national[i]+'章 · '+data[0],data[2]+'。'+data[3]])
+ save();state('reward')
+ ;[60,64,67,72,76,79].forEach((n,j)=>sound(n,1.45,.09,j*.13))
+ front.innerHTML='<div class="veil reward"><div class="chapterArt"></div><div class="prize"><div class="cap">第'+national[i]+'章　·　'+data[0]+'　✓</div><h2>'+data[2]+'</h2><p>'+data[3]+'</p>'+row(btn(i===5?'看三个明天':'下一章　'+chapters[i+1][0]+'　›',()=>guide(),'gold'),btn('留在这里',walk,'link'))+'</div></div>'
+ paintChapter(front.querySelector('.chapterArt'),i)
+ return true
+}
+function paintChapter(el,i){
+ const n=chapters[i][4]
+ vignette(el,n===26?15:n===0?21:19)
+ if(n)el.style.backgroundSize='auto 400%'
+ el.style.backgroundPosition='center '+(n?((n-26)%4)*100/3:50)+'%'
+}
+const progressMarks=(steps)=>'<div class="progressMarks">'+steps.map(p=>'<i class="'+(p[4]?'lit':'')+'"></i>').join('')+'</div>'
+function hudPage(){
+ let q=nowQuest()
+ $('area').innerHTML='<b>'+places[s.zone][0]+'</b><small>'+calendar()+'</small><div>'+(s.tipsOff?'查看章节':q.c===6?'终章已完成 · 街坊来信 '+jobCount()+'/3':'第'+national[q.c]+'章　'+q.label)+'</div>'+(q.c<6&&!s.tipsOff?progressMarks(route()[q.c]):'')
+ hud.querySelector('nav').innerHTML=btn('章节',()=>guide())+btn('地图',map)+btn('附近',nearby)+(s.born?btn('小衡',pocket):'')+btn('手账',book)+btn('菜单',menu)
+ $('talents').innerHTML=(completed()>0?btn('寻物',sense):'')+(completed()>=2?btn('街坊',neighbors)+(voyage().pending?.day<(s.day||0)?btn('回音',smallEvent):''):'')
+}
+function guide(index){
+ const q=nowQuest(),i=typeof index==='number'?index:Math.min(q.c,5),data=chapters[i],list=route(),steps=list[i]
+ const count=list.flat().filter(p=>p[4]).length
+ state('chapters')
+ const header='<div class="cap">明天邮局　　'+count+' / 24　　'+Math.floor(count*100/24)+'%</div>'
+ const rail=chapters.map((d,j)=>btn('<span>'+('0'+(j+1))+'</span>'+d[0]+'<em>'+(j<q.c?'✓':j>q.c?'·':list[j].filter(p=>p[4]).length+'/4')+'</em>',()=>guide(j),(i===j?'chosen ':'')+(j>q.c?'later':''))).join('')
+ let inside=i>q.c?'<p class="faint">完成第'+national[i-1]+'章，下一封信才会寄到。</p>':steps.map(([l,n,id,x,done])=>'<div class="it '+(q.id===id&&i===q.c?'here':'')+'"><i>'+(done?'✓':q.id===id?'◆':'·')+'</i>'+l+'</div>').join('')
+ const act=i===q.c?btn('去做这件事　›',follow,'gold'):i>q.c?btn('回到当前章',()=>guide(),'gold'):q.c===6?btn('三个明天',tomorrows,'gold'):btn('继续第'+national[q.c]+'章',follow,'gold')
+ front.innerHTML='<div class="veil chapters"><aside>'+header+rail+btn('我的成长　›',growth,'skills')+'</aside><article><div class="chapterArt"></div><div class="chapterInk"><div class="cap">'+(i<q.c?'本章完成':i>q.c?'尚未送达':'正在进行')+'　 /　'+places[data[4]][0]+'</div><h2>'+data[0]+'</h2><p>'+data[1]+'</p>'+inside+'<div class="gain">✦　'+(i<q.c?'已获得':'完成奖励')+'　'+data[2]+'</div>'+row(act,btn('街坊来信',neighbors,'link'),i===3&&decision('door')&&!decision('reply')?btn('换条路',switchPath,'link'):btn('散步册',()=>trailGuide(),'link'))+'</div></article>'+btn('×',walk,'cross')+'</div>'
+ paintChapter(front.querySelector('.chapterArt'),i)
+}
+function tomorrows(){
+ panel('回信之后',()=>'<p>三种明天可以留在同一份存档里。再回到邮筒，就能换一个落款。</p>'+row(...['家里的灯','自己的路','城里的树'].map((name,k)=>btn((s.tomorrow?.[k]?'✓ ':'')+name,()=>{if(s.tomorrow?.[k]){[routine,tickets,reunion][k]();return}if(k===2&&!s.done.tree)leadTo(2,'tree');else leadTo(0,'mail')})))+row(btn('街坊来信',neighbors),btn('玩纸船',()=>boatRun(true)),btn('收集和成长',growth)))
+}
+function sense(){
+ if(!s.born)return
+ const q=nowQuest(),list=finds[s.zone]||[],left=list.map((a,j)=>[a,j]).filter(([a,j])=>!found(s.zone,j)).sort(([a],[b])=>Math.abs(s.x-a[0])-Math.abs(s.x-b[0]))
+ if(q.id==='cog'&&s.zone===0){leadTo(0,'cog');return}
+ if(!left.length){toast(s.zone<10?'这里都找齐了。去手账看收藏吧。':'小衡的寻物用在最初十处街景里。');return}
+ const [[x,y,label]]=left[0]
+ beacon={n:s.zone,x,y,t:time+6};travel([x]);goal.item=null;toast('缎带指向「'+label+'」，轻点光圈。');sound(84,.8)
+}
+function growth(){
+ const a=jobCount(),b=totalStamps(),c=foundCount()
+ panel('小昱学会的事',()=>'<div class="skillsList">'+[
+ ['走自己的路',completed(),6,['第一次送信','小衡寻物','街坊来信','长按奔跑','灯塔调时','夜航竞速','三种明天'][completed()]],
+ ['街坊的信任',a,3,a===3?'河灯节 · 三位街坊的合照':'每段故事都能在街上留下一件东西'],
+ ['旅途手艺',b,16,'每条路集齐四枚邮印，换一种本领'],
+ ['和小衡默契',c,40,c>=24?'沿路自动收下拾光':c>=8?'拾取距离增加一倍':'找到八件后，扩大拾取范围']
+ ].map(([l,n,total,d])=>'<div><b>'+l+'　'+n+' / '+total+'</b><div class="meter"><i style="width:'+n*100/total+'%"></i></div><small>'+d+'</small></div>').join('')+'</div>'+row(btn('章节',()=>guide()),btn('看收藏',cabinet),btn('散步册',()=>trailGuide()),btn('街坊来信',neighbors,'gold')),true)
+}
+function coldOpen(){
+ state('origin');s.originStep=-1;save()
+ front.innerHTML='<div class="veil cold"><div class="chapterArt"></div><div class="inkStart"><div class="cap">序　 /　 六月二十七日</div><h2>在吗？</h2><p>小昱一号写给未来的信还没扔进邮筒，底下就掉出一张回执。<br>「已签收」。签名是她自己的。日期却是八月。</p><p class="faint">如果二号接手了我的生活，还会记得我吗？<br>她想把今天留给未来，哪怕只有长椅上的一分钟。</p><div class="readActions">'+row(...['记下舒服的那一面','两种感觉都写下来'].map((x,i)=>btn(x,()=>{
+ s.firstPage=i?'我觉得有点不好意思。可是，躺在长椅上真的很舒服。':'我躺在长椅上，真舒服啊。';s.journal.push(['六月 · 长椅',s.firstPage]);delete s.originStep;s.formed=true
+ zone(6,53);talk('八月十三日 · 灯下',['@hello','纸上只有这么一句。窗边多了一只白袜子，底下压着一张潮湿的纸。','小昱：我本来想拿它做个娃娃。剪刀都找出来了……还是舍不得剪。'],()=>{walk();toast('第一章　·　点右下角拿起白袜子')})
+ },i?'gold':'')))+'</div></div></div>'
+ paintChapter(front.querySelector('.chapterArt'),1)
+}
+function nextJourney(){
+ const first=s.previousTrip&&!voyage().welcomed;voyage().welcomed=true
+ walk()
+ if(first&&s.born&&s.letter)ask('邮筒里还有一张回执','从前的日子都记着。回执上明明已经签过字，六月的一号却说，她从来没收到过。阿禾在雨夜分拣室等你。',[['看看新章节',guide],['留在原地',walk]])
+}
+function firstPlay(){
+ if(started&&s.originStep==null&&s.formed){nextJourney();return}
+ started=true;reviewing=false
+ if(s.originStep>=0&&s.originStep!=null){origin(s.originStep);return}
+ coldOpen()
+}
+function chapterAction(id){
+ if(id==='festival'){boatRun(true);return true}
+ if(id==='viewclock'){towerHour();return true}
+ if(id==='againTrain'){railGame(true);return true}
+ if(id==='friends'){groupShot();return true}
+ if(id==='dailyNote'){smallEvent();return true}
+ if(id==='village'){neighbors();return true}
+ if(id==='mail'&&s.letter&&(!s.bound||(!s.previousTrip&&!flag('shore')))){guide();return true}
+ const q=nowQuest()
+ if(q.id!==id)return false
+ const f=postScenes[id]
+ if(!f)return false
+ f();return true
+}
+function towerHour(){
+ ask('借一束光','转动塔上的时针，城里的天色也会跟着变。',phases.map((l,k)=>[l,()=>{s.clock=k*75;changeHour();walk()}]))
+}
+function makeDistrict(){
+ const rows=[
+ ['雨夜分拣室','明天邮局 · 找不到收件人的地方',[[9,'主街','goCity','',0,46],[24,'值班员','village'],[92,'旧邮局','oldPost','',23,14]]],
+ ['河上高架桥','不停车的七号车',[[7,'去候车室','goStation','',18,26],[25,'再次调度','againTrain'],[92,'回到主街','goCity','',0,46]]],
+ ['雾灯塔','一束光穿过两座城',[[8,'回家','goRoom','',6,30],[40,'借一束光','viewclock'],[90,'去书屋','toBooks','',22,25]]],
+ ['河灯节','能把明天寄出去的地方',[[9,'回家','goRoom','',6,23],[54,'纸船夜航','festival'],[76,'街坊合照','friends'],[92,'主街','goCity','',0,46]]]
+ ]
+ places.push(...rows)
+ const seen=new Set()
+ for(let home of ['bread','seeds'])for(let door of ['quiet','listen']){
+  const entries=route(home==='bread',door==='quiet').flat()
+  for(let [label,n,id,x] of entries){
+   if(!postScenes[id]||seen.has(n+'-'+id))continue
+   seen.add(n+'-'+id);places[n][2].push([x,shortName[id],id])
+  }
+ }
+ for(let [n,x,dest,id,l] of [[0,24,30,'newPost','明天邮局'],[18,85,31,'bridgeGo','上高架桥'],[22,87,32,'towerGo','去灯塔'],[0,85,33,'lightGo','去河灯节']])places[n][2].push([x,l,id,'',dest,48])
+ places[6][2].push([31,'明天的小事','dailyNote'])
+ for(let p of places)p[2].sort((a,b)=>a[0]-b[0])
+}
+
+const shortName={mist:'起雾的玻璃',sack:'两只邮袋',rescue:'值夜的委托',cog:'缎带下的齿轮',sorter:'分拣台',seven:'七号检票口',rails:'扳道器',chase:'漏掉的那一站',rider:'末班乘客',doorNote:'两份索引',halfA:'前半句话',halfB:'后半句话',proof:'原来的纸条',register:'值班簿',beam:'灯塔棱镜',ink:'签收人',boat:'纸船摊',river:'放船',shore:'对岸的信'}
+function postChoice(title,question,key,options){
+ ask(title,question,options.map(([l,v,text,note])=>[l,()=>talk(title,text,()=>finishPost(key,note,v))]))
+}
+function switchPath(){
+ ask('换一条路','两份索引指向同一张纸条。找到的字会留在手里。',[['从书屋继续',()=>{voyage().choices.door='quiet';save();if(oldLand(s.zone))zone(22);else walk()}],['去城里听电话',()=>{voyage().choices.door='listen';save();if(s.sealed)gateChoice();else walk()}],['暂时搁下',walk]])
+}
+const postScenes={
+ mist(){
+ talk('雨夜分拣室',['叮。铜铃在门顶晃了晃。柜台后，一个和小昱差不多大的女孩正忙着接漏水。','阿禾：先接一下！左边那只脸盆，快满了！','小昱把盆挪到脚边。蓝墨水从天花板滴下来。每一滴里，都有个很小的「昱」字。','阿禾：你也来取挂号信？名字在玻璃上，得擦开才能看见。'],()=>wipeGlass('glass','用手指擦亮玻璃，找出回执的日期','８月１３日　／　已签收',()=>{
+ talk('签名栏',['小昱：……我今天才收到来信啊。谁替我签的？','阿禾拿走那张回执，跟六月留下来的底单叠在一起。连纸边的小缺口都完全吻合。','阿禾：奇怪。这是你自己寄的，也是你自己领的。可两个月前，这张单子就从投信口掉出来了。','小衡的缎带朝柜台下面飘了飘。那里有两只布袋在漏水。'],()=>finishPost('mist','回执在六月就已签好。收件人写着八月的我。'))
+ }))
+ },
+ sack(){
+ talk('漏雨的邮局',['小昱：一袋是小馆订的面粉，一袋是院子里的种子。还有没有干地方？','阿禾把自己的雨衣脱下来。两个人扯着四只袖口，还是差了半截。','阿禾：咱们一人跑一趟。你先挑，另一袋交给我。'],()=>postChoice('两条路','你亲手送的那一袋，会改变街上先开张的铺子。','sack',[
+ ['扛面粉，去小馆','bread','她扛起那袋面粉。刚走出门，背上的小衡就白了一层。|小昱：咱俩谁是白袜子呀？你现在是袋面了。','我选了小馆。今夜赶一炉面包。'],
+ ['护种子，回院子','seeds','她掀起外套护住纸袋，小衡只好跟一百颗种子挤在一起。|小昱：你先替我听着。哪一颗想先发芽，回来告诉我。','我选了院子。留下种子，等雨停。']]))
+ },
+ rescue(){
+ if(branchHome())talk('河畔小馆','柜台上有三张订条。送餐地址全写着七号车。|店主：车不停了，没人来取。可每天凌晨，钱都会从门底塞进来。|小昱：那还得烤。她要是刚好今天下车呢？',()=>oven('loaf',()=>talk('最后一炉','她多烤了一个不加糖的。掰开时，面包里竟夹着一个油纸包。|油纸里是一张齿轮的拓印。背面写着「我掉在绿色邮筒往右一点的地方」。|店主：往后你来，靠窗这张桌就给你留着。',()=>finishPost('rescue','面包出炉。街口的夜宵摊亮了灯。'))))
+ else talk('窗外的院子','小昱：糟了，雨从花架上面漏进来了。|木架上原来有一套接雨的小水道。她捋起袖子，试着让水流到最下面的陶罐里。',()=>channelGame('rain',()=>talk('陶罐','最后一滴水落进陶罐，罐底浮起一枚防水的小纸包。|纸上画着一枚齿轮，背面写着「我掉在绿色邮筒往右一点的地方」。|一株嫩芽从砖缝里冒出了头。小昱用手挡了会儿雨。',()=>finishPost('rescue','雨水接进陶罐。主街有了新的花架。'))))
+ },
+ cog(){
+ talk('路面','一截金黄的缎带在风里打转。小昱跟着它蹲下来。|小昱：小衡，这和你脖子上的是一对儿呀。|缎带底下别着一枚齿轮。缺了一齿，正好能咬住那张回执的缺口。',()=>finishPost('cog','在邮筒旁捡到了分拣机最后一枚齿轮。'))
+ },
+ sorter(){
+ talk('分拣台','阿禾：机器会把时间当成街道。咱们得先教它三个地址。|她把六月的旧信、八月的回执和一张还没写的纸摊开。',()=>lettersGame('sort',[
+ ['我躺在公园的长椅上。',0],['小衡躲在包里。',1],['这张纸，想等走到了再写。',2],['我要让以后的小昱看到我。',0],['一只没剪过的白袜子。',1],['寄给还没去过的地方。',2]
+ ],['六月','八月','留白'],()=>talk('分拣台',['铁齿咬住信纸。哐当，机器吐出了半截窄窄的票。','阿禾：七号车……它已经沿河开了五十趟了。每次到我们窗前，车里都有人朝这边举手。','小昱：那为什么没停过？','阿禾抬起那只接雨的盆。底下压着一摞退票，每张都写着同一行字。','「乘客未同意下车。」'],()=>finishPost('sorter','邮局重新开门了。回执上的印章来自七号车。'))))
+ },
+ seven(){
+ talk('七号检票口',['检票口只有一把椅子。椅面上有一道被鞋跟磕出来的小月牙。','小昱小时候也这样坐着等过车。她试着把脚往回够，发现那道月牙离现在的鞋尖远了好多。','扩音器：请代领人出示证件。','小昱：我来找人。她要不愿意，我就陪她坐一圈。','椅背翻了个面，一只铜哨滚下来。'],()=>finishPost('seven','我答应过她，先陪她坐一圈。'))
+ },
+ rails(){
+ talk('高架桥','轨道绕河转了一圈，又接回了自己。|小昱把铜哨含在嘴里，手指按住了扳道器。|小昱：车要有第二条路，车上的人才能选在哪里下。',()=>railGame(false))
+ },
+ chase(){
+ talk('移动的田野','车窗外总重复同一块麦田。每过一回，玻璃上就有一个字一闪而过。|小昱：小衡，你帮我记前一个，我记后一个。',()=>windCatch('train',()=>talk('第四遍经过','四个字终于连上了。「让我自己」。|小昱：自己什么呢？|窗玻璃里，有个绑着旧发绳的女孩直直看着她。她回头，七号座上真的坐着一个人。',()=>finishPost('chase','车窗上只来得及写下四个字。让我自己。'))))
+ },
+ rider(){
+ talk('七号座',['那女孩坐在椅子的最边上，鞋跟在椅子腿上轻轻磕了一下。','六月的一号：你是来接班的，还是来接我的？','小昱：我想问问这张单子。','女孩把手缩进袖子里。窗外，站台正一点点靠近。'],()=>postChoice('下一站','汽笛只响一次。小昱想起检票口的约定。','seat',[
+ ['坐下来，陪她再绕一圈','stay','小昱把包摆在两人中间。|六月的一号：我写了张纸条。怕被收走，就夹在你不爱看的那本书里了。|小昱：……哪本？范围有点大啊。|两个人笑得同时往前一栽。','我陪一号又坐了一圈。她把书名写在我手心。'],
+ ['把铜哨交给她，由她喊停','whistle','她没有马上吹。一路过了三个路口，她才试着吹了一小声。|车慢慢停下。她站在车门旁，把一张借书证塞进小昱手里。|六月的一号：我可以下次自己再坐吗？|小昱：哨子你拿着呢。','我把哨子交还给一号。她第一次自己喊停。']]))
+ },
+ doorNote(){
+ talk('蓝皮书','她在两页纸中间找到一条窄窄的缝。纸条被撕走了。|书背上的索引有两种。一种记下当时听到了什么，一种记下她后来写了什么。',switchPath)
+ },
+ halfA(){
+ let b=quietPath()
+ talk(b?'借书卡背面':'左边的听筒',b?'铅笔印子透到了下一页。斜着对光，能看见几个字。':'这一次，铃响了好久。她等对方先开口。|六月的一号：让我自己……',()=>wipeGlass('firstHalf','沿着浅浅的笔迹划过纸面','让我自己回答',()=>finishPost('halfA','让我自己回答。')))
+ },
+ halfB(){
+ let b=quietPath()
+ talk(b?'家里的灯':'另一端的雨',b?'台灯底下压着一张复写纸。纸上有两个句号，却只有一句话。':'另一个听筒里传来很轻的呼吸声。说话的人停了又停。',()=>echoGame('half',()=>talk('空出来的两拍','「等我想好了，再寄出去。」|她在这句话前面停了两拍。录音里那两拍曾经被当成杂音剪掉了。',()=>finishPost('halfB','等我想好了，再寄出去。'))))
+ },
+ proof(){
+ talk('旧邮局',['阿禾打开一只挂着红绳的抽屉。里面放满了纸条，中间都撕开过。','阿禾：每个人写到「让我自己回答」，机器就以为信写完了。剩下那半句，放不进同一个格子。','小昱把两截纸拼在一起。纸边恰好对上。'],()=>postChoice('末尾的空格','阿禾拿着浆糊，等她开口。','reply',[
+ ['把停顿也贴回去','space','她在中间多留了两指宽。抽屉关不上了。|阿禾：那……咱们干脆把挡板抽掉？|挡板下面，竟压着灯塔的钥匙。','我想留给自己两拍停顿。'],
+ ['请阿禾把两句一起念完','read','阿禾一口气念完，吸了好长一口气。|小昱：你看，少这两秒可不行吧。|阿禾笑着把抽屉拆开，钥匙从挡板下面掉了出来。','我找了个愿意把两句话都听完的人。']]))
+ },
+ register(){
+ talk('值班簿',['七月二十七日，灯塔自动改了投递规则。','@stop','值班员怕信一直送不到，勾选了「允许同名的人代签」。','小昱：这上面一共有几个小昱？','三个签名叠在一起。墨色最浅的那一个，被灯架的影子挡住了。'],()=>finishPost('register','七月二十七日，灯塔允许同名的人代签。'))
+ },
+ beam(){
+ talk('灯室','光线得从三面镜子弹过去。小昱试着抬起一面，墙上的字跟着亮了一下。',()=>channelGame('light',()=>talk('墙上的字',['影子分开。第一个名字写得工工整整，第二个是六月的一号。','第三行空着。','小昱：那……回执上那个歪歪扭扭的昱，是谁写的？','阿禾：去树根下看看原件吧。灯照得出影子，照不出纸背。'],()=>finishPost('beam','墙上只有两道影子。第三行，还没人写。'))))
+ },
+ ink(){
+ talk('纸背',['档案纸的背面，夹着一张规定大小的练字纸。同一个「昱」，写了整整一排。','最后那一个，最上面的一横微微往下凹。小昱试着照写一遍，笔尖刚好陷进纸上那个坑。','小昱：……是我。','那天她怕六月一直等，早早练好了签名。机器把那张练习纸认成了回执。','她还没拆开一号的信，就替自己答了个「好」。',decision('seat')==='stay'?'她想起那一圈多坐的车。原来多等一会儿，也不一定就会错过站。':'她想起交出去的那只铜哨。下车这件事，她已经让那个人自己决定过一次了。'],()=>postChoice('要怎么处理这张回执','阿禾把印章翻过来。下面有两面。','ink',[
+ ['盖上「作废」，重新寄','void','红印落下的时候，小昱下意识闭了一下眼睛。|小昱：早知道这么响，我就捂一下小衡了。|阿禾去拿新信封。小昱在旧的那张纸上，第一次把自己的名字横着划掉了。','旧回执作废。我要郑重地再写一次。'],
+ ['在背面写「我还在想」','wait','她把那张纸翻到背面，写了五个字。|阿禾：写完了吗？|小昱：这五个字写完了。别的还没。|阿禾把新加宽的抽屉拉开，让她把信平平整整放了进去。','我还在想。旧回执的背面有了真正的回答。']]))
+ },
+ boat(){
+ const from=decision('ink')==='wait'?'那张练习纸被她折成了一条船。「我还在想」正好留在船舷上。':'阿禾拿来一张干净的新纸。旧回执上的红印透过来，像一盏小灯。'
+ postChoice('纸船摊',from+'<br>落笔之前，她得先想好收件人。','boat',[
+ ['给六月的一号','one','小昱：轮到我先问了。你那边还下雨吗？|她把船头翘起来一点。','纸船寄给一号。'],
+ ['给还没到的二号','two','小昱：要是有天你来了，想先听哪段故事？|她没在到达日期那栏填上任何数字。','纸船没有到达日期，留给二号。']])
+ },
+ river(){boatRun(false)},
+ shore(){
+ talk('河对岸',[decision('boat')==='one'?'六月的一号：雨停了。我今天又在长椅上躺了一会儿。':'纸船沿岸转了一圈，回到了小昱脚下。收件人那一栏空着。船里却多了一张六月借书卡。',decision('reply')==='space'?'纸上有一段两指宽的空白。她认出来了，那是她亲手留下的。':'阿禾的声音从河对岸传过来。这一次，她慢慢把整封信念完。','六月的一号：我写「在吗」，是想知道后来有一天，你是不是还愿意听我说完。',s.firstPage||'我躺在长椅上，真舒服啊。',branchHome()?'岸边传来面包的香气。她才想起，小馆还留着一张靠窗的桌子。':'那丛从雨里救回来的花，在对岸开了。','小昱：我这就回信。这次我得自己签。'],()=>finishPost('shore','我听见了。现在轮到我把今天讲给你。'))
+ }
+}
+function finalLine(){
+ return (decision('seat')==='stay'?'我们多坐了一圈车，车窗里是两个人。':'那只铜哨归你了。想下车的时候，你自己吹。')+(decision('ink')==='wait'?'我还有些事没想好。想好了，再给你写信。':'那张写早了的回执已经作废。这一张，才是我的。')
+}
+
+let playTick=null,arcKey=null
+function plane(e,target,w,h){
+ let r=target.getBoundingClientRect()
+ return rotated()?[(e.clientY-r.top)/r.height*w,(r.right-e.clientX)/r.width*h]:[(e.clientX-r.left)/r.width*w,(e.clientY-r.top)/r.height*h]
+}
+function mini(name,rules,render,controls,exit=walk){
+ state('play')
+ front.innerHTML='<div class="veil mini"><section><div class="cap">明天邮局　 /　 '+name+'</div><p>'+rules+'</p><div class="playboard">'+render()+'</div><div id="feedback"></div>'+controls()+btn('×',exit,'cross')+'</section></div>'
+}
+function hint(v){if($('feedback'))$('feedback').textContent=v}
+function checkpoint(k,init){let p=voyage().puzzles;return p[k]??=init}
+function wipeGlass(id,rules,word,finish){
+ let p=checkpoint(id,{}),pad,c,last
+ function done(){delete voyage().puzzles[id];finish()}
+ mini('纸背的字',rules,()=>'<div class="fogWord">'+word+'<canvas id="glass" width="768" height="228"></canvas></div>',()=>row(btn('用袖口抹一遍',()=>{for(let j=0;j<3;j++)for(let i=0;i<10;i++)if(!p[j*10+i]){wipe((i+.5)*76.8,(j+.5)*76);return}}),btn('看清了',()=>Object.keys(p).length>=19?done():hint('还有一半藏在雾里。'),'gold')))
+ pad=$('glass');c=pad.getContext('2d')
+ const fill=c.createLinearGradient(0,0,700,250);fill.addColorStop(0,'#99b3b2');fill.addColorStop(.55,'#d5dddd');fill.addColorStop(1,'#789995')
+ c.fillStyle=fill;c.fillRect(0,0,768,228)
+ for(let j=0;j<160;j++){c.beginPath();c.arc((j*193)%768,(j*47)%228,2+j%5,0,6.28);c.fillStyle='#e6ffff54';c.fill()}
+ c.globalCompositeOperation='destination-out'
+ function wipe(x,y){
+  c.beginPath();c.arc(x,y,69,0,Math.PI*2);c.fill()
+  let n=Object.keys(p).length
+  for(let k=0;k<30;k++)if(Math.hypot(x-(k%10+.5)*76.8,y-((k/10|0)+.5)*76)<77)p[k]=1
+  if(Object.keys(p).length!==n){save();sound(65+n%8,.23,.024)}
+  if(Object.keys(p).length>=19){c.clearRect(0,0,768,228);hint('字迹清楚了，点「看清了」')}else hint('擦亮 '+Math.floor(Object.keys(p).length/19*100)+'%')
+ }
+ for(const k of Object.keys(p))wipe((k%10+.5)*76.8,((k/10|0)+.5)*76)
+ pad.onpointerdown=e=>{audio();pad.setPointerCapture(e.pointerId);last=plane(e,pad,768,228);wipe(...last)}
+ pad.onpointermove=e=>{if(!pad.hasPointerCapture(e.pointerId))return
+ let [x,y]=plane(e,pad,768,228),d=Math.ceil(Math.hypot(x-last[0],y-last[1])/28)
+ for(let i=1;i<=d;i++)wipe(last[0]+(x-last[0])*i/d,last[1]+(y-last[1])*i/d)
+ last=[x,y]}
+}
+function oven(key,finish){
+ let p=checkpoint(key,{batch:0}),temperature=25,fire=false,speed=1
+ function toggleFire(){fire=!fire;$('flame').querySelector('button').textContent=fire?'收火':'添柴'}
+ function pull(){
+ const goal=[50,73,37][p.batch]
+ if(Math.abs(temperature-goal)>9){hint(temperature<goal?'还差一点，再添柴。':'火旺了，收火等指针退回来。');return}
+ sound(76,.5);fire=false;temperature=18
+ if(++p.batch===3){delete voyage().puzzles[key];finish();return}
+ save();paint();hint('香气出来了。下一炉换个火候。')
+ }
+ mini('雨夜的小烤炉','添柴升温，收火降温。指针进金色区时出炉。',()=>'<div class="trays"></div><div class="gauge"><b></b><em></em></div>',()=>row('<span id="flame">'+btn('添柴',toggleFire)+'</span>',btn('出炉',pull,'gold'),btn('慢火',()=>{speed=.42;hint('小火慢烤，留意指针。')})))
+ const gauge=front.querySelector('.gauge')
+ function paint(){
+  gauge.style.setProperty('--pos',[50,73,37][p.batch]+'%')
+  front.querySelector('.trays').innerHTML=['奶香包','脆皮卷','小圆面包'].map((v,i)=>'<div class="'+(i===p.batch?'hot':'')+'"><i></i>'+(i<p.batch?'✓ ':i===p.batch?'正在烤 · ':'')+v+'</div>').join('')
+  $('flame').querySelector('button').textContent=fire?'收火':'添柴'
+ }
+ paint()
+ playTick=dt=>{temperature=clamp(temperature+(fire?24:-16)*dt*speed,6,96);gauge.style.setProperty('--heat',temperature+'%')}
+}
+function lettersGame(key,letters,tags,finish){
+ let p=checkpoint(key,{index:0})
+ function choose(j){
+ let a=letters[p.index]
+ if(a[1]!==j){hint(a[2]||'再看看纸上的物件，想想它出现在哪一天。');sound(49,.4);return}
+ sound(67+p.index,.5)
+ if(++p.index===letters.length){delete voyage().puzzles[key];finish();return}
+ save();display()
+ }
+ function display(){
+ mini('手工分拣　'+(p.index+1)+' / '+letters.length,'把手里的纸条送进合适的格子。',()=>'<div class="paperSlip">'+letters[p.index][0]+'</div>',()=>row(...tags.map((v,j)=>btn(v,()=>choose(j))),btn('看邮戳',()=>hint('这一封投给「'+tags[letters[p.index][1]]+'」。'),'link')))
+ }
+ display()
+}
+function echoGame(key,finish){
+ let tune=key==='half'?[0,1,3,2,2,0]:[1,0,2,3,1],pos=0,elapsed=-1,playing=-1,keys
+ function hit(i){
+ if(elapsed>=0)return
+ sound([60,64,67,72][i],.68,.16)
+ if(tune[pos]!==i){hint('留在第 '+(pos+1)+' 拍，听听下一声。');sound([60,64,67,72][tune[pos]],.9,.16,.4);return}
+ if(++pos===tune.length){finish();return}
+ hint('已接住 '+pos+' / '+tune.length+' 拍')
+ }
+ function listen(){pos=0;elapsed=0;playing=-1;hint('听完再弹，记住两次相同的音。')}
+ mini('停顿的两拍','听一次，按亮起的顺序轻敲窗铃。',()=>'<div class="chimes">'+['云','风','月','星'].map((t,i)=>btn(t,()=>hit(i))).join('')+'</div>',()=>row(btn('再听一次',listen),btn('看谱子',()=>{elapsed=-1;keys.forEach(el=>el.classList.remove('gold'));hint(tune.map(k=>'云风月星'[k]).join('　·　'))})))
+ keys=front.querySelectorAll('.chimes button');listen()
+ playTick=dt=>{
+ if(elapsed<0)return
+ elapsed+=dt;let i=Math.floor(elapsed/.65)
+ if(i===playing)return
+ playing=i;keys.forEach(el=>el.classList.remove('gold'))
+ if(i>=tune.length){elapsed=-1;hint('轮到你了');return}
+ keys[tune[i]].classList.add('gold');sound([60,64,67,72][tune[i]],.6,.16)
+ }
+}
+// 光沿格子中心前进，转一块镜子会改变余下的整段光路。
+function channelGame(key,finish){
+ const light=key==='light', mirrors=light?[1,9,11,15,3,13]:[2,10,8,12,7]
+ const ideal=light?[1,1,1,1,1,1]:[1,0,0,1,0]
+ let p=checkpoint(key,{a:mirrors.map((_,i)=>1-ideal[i])})
+ function trace(){
+ let x=-1,y=0,dx=1,dy=0,path=[[-.45,.5]],seen=new Set()
+ for(let count=0;count<70;count++){
+  x+=dx;y+=dy
+  path.push([x+.5,y+.5])
+  if(x<0||x>3||y<0||y>3)return [path,x===4&&y===3]
+  let v=mirrors.indexOf(y*4+x)
+  if(v>=0){
+   const id=[x,y,dx,dy].join()
+   if(seen.has(id))break
+   seen.add(id)
+   ;[dx,dy]=p.a[v]?[dy,dx]:[-dy,-dx]
+  }
+ }
+ return [path,false]
+ }
+ function show(){
+ const [path,ok]=trace()
+ mini(light?'灯塔 · 棱镜':'院子 · 接雨',light?'转动斜镜，把左上角的光送到右下角出口。':'转动斜板，让雨水从左上角流到右下角的水罐。',()=>'<div class="raygrid '+(light?'':'water')+'">'+Array.from({length:16},(_,k)=>{
+ let m=mirrors.indexOf(k)
+ return m<0?'<i></i>':btn(p.a[m]?'＼':'／',()=>{p.a[m]^=1;save();show()},'mirror')
+ }).join('')+'<svg viewBox="0 0 4 4"><polyline fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width=".061" points="'+path.map(a=>a.join(',')).join(' ')+'"/></svg></div>',()=>row(btn('提示',()=>{let k=mirrors.findIndex((m,i)=>p.a[i]!==ideal[i]);if(k>=0)front.querySelectorAll('.raygrid > *')[mirrors[k]].classList.add('glowKey')},'link'),btn(ok?'接通了　›':'检查出口',()=>{if(!ok){hint('还没有到出口，注意拐角。');return}delete voyage().puzzles[key];finish()},'gold')))
+ if(ok)hint(light?'签名亮起来了。':'听，雨滴落进罐底了。')
+ }
+ show()
+}
+function railGame(replay){
+ const a=checkpoint('track',{lines:[0,0,0,0]})
+ const seed=replay?(voyage().departures||0)%3:0
+ const expected=[[1,1,0,1],[0,1,1,0],[1,0,1,0]][seed]
+ let train=-1,end=0
+ function display(){
+ let y=0;end=0
+ const path=a.lines.map((t,i)=>{y^=t;return y})
+ const stops=expected.map((t,i)=>{end=i?end^t:t;return end})
+ mini('河上高架桥','车从上轨出发。点击直轨或交叉轨，让车经过每一盏亮灯。',()=>'<div class="switches">'+a.lines.map((t,i)=>btn('<span class="rSignal '+(stops[i]?'down':'')+'"></span><svg viewBox="0 0 100 100"><path d="'+(t?'M0 20L100 80M0 80L100 20':'M0 20H100M0 80H100')+'"/></svg>'+(t?'交叉':'直行'),()=>{if(train>=0)return;a.lines[i]^=1;save();display()})).join('')+'<b id="car">▰</b></div>',()=>row(btn('发车',()=>{if(train<0){train=0;hint('开往七号站台……')}},'gold'),btn('看线路',()=>hint('目标轨道　'+stops.map(n=>n?'下':'上').join(' → ')))))
+ const car=$('car')
+ playTick=dt=>{
+ if(train<0)return
+ let i=Math.floor(train),f=train-i
+ let y0=i===0?0:path[i-1]
+ car.style.left=train*25+'%';car.style.top=(16+(y0+(path[i]-y0)*f)*49)+'%'
+ train+=dt*1.5
+ if(Math.floor(train)>i){
+ if(path[i]!==stops[i]){hint('第 '+(i+1)+' 盏灯没亮。改动这里的轨道再出发。');train=-1;return}
+ sound(60+3*i,.45)
+ if(i===3){delete voyage().puzzles.track
+ if(replay){voyage().departures=(voyage().departures||0)+1;walk();toast('成功发车　'+voyage().departures+' 趟')}
+ else finishPost('rails','七号车终于有了第二条路。')
+ }
+ }
+ }
+ }
+ display()
+}
+function windCatch(key,finish){
+ let hits=0,left=0,rate=1,miss=0
+ let text=key==='train'?'让我自己':'到家报安'
+ mini('车窗外的字','等纸片掠过中间的亮窗，点一下「记住」。',()=>'<div class="pastWords"><b></b><i></i></div>',()=>row(btn('记住',()=>{
+ if(Math.abs(left-50)<(rate===1?14:22)){sound(66+hits,.6);left=0;el.style.left='0%';if(++hits===4){finish();return}hint(text.slice(0,hits)+'　'+hits+' / 4')}
+ else{miss++;hint('再等下一片，已经记住的字还在。');if(miss>=3)rate=.48}
+ },'gold'),btn('放慢',()=>rate=.48)))
+ let el=front.querySelector('.pastWords i')
+ playTick=dt=>{left=(left+dt*rate*(55+hits*10))%100;el.style.left=left+'%';el.textContent=text[hits]}
+}
+function boatRun(replay){
+ let lane=1,at=1,life=3,run=0,hit=0,combo=0,stars=0,paused=true,slow=reduced,flame=0
+ const total=replay?22:11,lights=Array.from({length:total},(_,i)=>({lane:replay?Math.floor(Math.random()*3):[1,0,0,2,1,0,1,2,2,0,1][i],reef:i%3!==0}))
+ function shift(d){lane=clamp(lane+d,0,2)}
+ function start(){paused=!paused;$('launch').querySelector('button').textContent=paused?'继续':'暂停'}
+ mini('河灯节 · 纸船夜航','上下换道接灯。避开暗石，带回 '+(replay?'尽量多的灯':'至少三盏灯')+'。',()=>'<canvas id="canal" width="900" height="270"></canvas>',()=>row(btn('↑　上',()=>shift(-1)),'<span id="launch">'+btn('出发',start,'gold')+'</span>',btn('↓　下',()=>shift(1)),btn('缓流',()=>{slow=true;hint('水流慢下来了')})))
+ let cvs=$('canal'),c=cvs.getContext('2d')
+ cvs.onpointerdown=e=>{lane=clamp(Math.floor(plane(e,cvs,900,270)[1]/90),0,2)}
+ arcKey=k=>{if(k==='arrowup')shift(-1);if(k==='arrowdown')shift(1);if(k===' ')start()}
+ function result(){
+ const score=stars
+ if(!replay&&score>=3){voyage().record=Math.max(voyage().record||0,score);finishPost('river','穿过桥洞，纸船带回了 '+score+' 盏灯。');return}
+ if(replay){voyage().high=Math.max(voyage().high||0,score);save()}
+ ask(replay?'纸船靠岸':'再试一次','接到 '+stars+' 盏灯。'+(replay?'夜航纪录 '+voyage().high+' 盏。':'轻点河面可以直接换到那条水道。'),[['再出发',()=>boatRun(replay)],['上岸',walk]])
+ }
+ playTick=dt=>{
+ if(!paused)run+=dt*(slow?.53:1)*(replay?1.35:1)
+ at+=(lane-at)*Math.min(1,dt*14)
+ c.fillStyle='#102b40';c.fillRect(0,0,900,270)
+ for(let j=0;j<80;j++){c.fillStyle=j%3?'#75c4cb40':'#fac37248';c.fillRect(900-(j*59+run*175)%960,j*113%270,9+j%29,2)}
+ for(let j=1;j<3;j++){c.fillStyle='#bdecfa30';c.fillRect(0,90*j,900,2)}
+ for(let i=hit;i<total;i++){
+ const q=lights[i],x=660+i*310-run*294,y=q.lane*90+45;if(x>940)break
+ if(x<112){
+ hit++;if(Math.abs(at-q.lane)<.56){stars++;combo++;sound(68+Math.min(12,combo),.52,.14);flame=.34}
+ else{combo=0;if(q.reef&&Math.abs(at-(q.lane+1)%3)<.55){life--;sound(35,.45)}}
+ if(hit===total||life===0){result();return}
+ continue
+ }
+ c.shadowColor='#ffad36';c.shadowBlur=30;c.fillStyle='#ffca66';c.beginPath();c.ellipse(x,y,17,22,0,0,7);c.fill();c.shadowBlur=0;c.fillStyle='#ff9350';c.fillRect(x-9,y+20,18,6);c.fillRect(x,y+23,2,10)
+ if(q.reef){const b=((q.lane+1)%3)*90+45;c.fillStyle='#72919c';c.beginPath();c.moveTo(x-30,b+20);c.lineTo(x-10,b-16);c.lineTo(x+12,b-20);c.lineTo(x+32,b+20);c.fill();c.fillStyle='#263c52';c.fillRect(x-24,b+9,47,11)}
+ }
+ const y=45+at*90+2*Math.sin(time*3);flame-=dt
+ c.save();c.translate(111,y);c.rotate((lane-at)*.14+Math.sin(time*3)*.03);c.fillStyle=flame>0?'#ffd784':'#ffeeda';c.beginPath();c.moveTo(-50,-7);c.lineTo(-19,-2);c.lineTo(4,-33);c.lineTo(25,-4);c.lineTo(49,-8);c.lineTo(21,18);c.lineTo(-28,18);c.fill();drawCell(c,18,3,-15,-21,42);c.restore()
+ hint('船身 '+'♥'.repeat(life)+'　河灯 '+stars+'　连接 '+combo+'　航程 '+hit+' / '+total)
+ }
+}
+
+// 街坊和明天邮局是以双城原作设定创作的新故事。
+const jobs=[
+ {title:'一张空桌',cast:'许姨 · 河畔小馆',reward:'给小衡留一把椅子',where:[13,11,10,13],tasks:['问一问倒扣的碗','替一只碗量尺寸','去院子认领餐巾','回小馆开席'],
+ opening:'小昱刚坐下来，许姨就把她对面那只碗收了。|许姨：上次你把碗一扣，别的客人学去了。现在每天都有一桌没人来。|小昱：那是给我儿子垫高的。|她把小衡从包里抱出来。许姨盯着他，默默把碗又摆回去。|许姨：我那小外孙也这么大。长大以后就没回来吃过几次饭。|桌上钉着一块小木牌，写着「留座」。',
+ question:'这张桌子明天还要留吗？',pair:['给孩子们留着','把它改成拼桌'],
+ answer:['许姨翻过木牌。在背面添了两个字，矮座。|小昱：那我们得有把不会翻的椅子。','小昱把两张桌子并到一起，中间差了半寸。|许姨：缺块桌布。缝大点儿，愿意坐的都能来。'],
+ middle:['铺子里剩下一块碎布。小昱想量一量碗底有多宽，许姨伸出手掌，比得一点不差。原来她还记得抱孩子的手势。','铺子里有两块旧桌布，一块白的，一块蓝的。许姨拿粉笔在中间划线，划到一半笑了，说怎么还给人分了界。'],
+ twist:'晾衣绳上夹着一块旧餐巾。边上用蓝线绣着一只碗。|许姨：我一直觉得他不记得这儿了。你看看反面。|反面是最近的日期，还有一排密密麻麻的数字。|小昱：这是他量的桌子高度。|从口袋里掉出来四只软木脚套，正好能垫平那张高低不齐的小桌子。',
+ end:['第一位客人的腿比凳子还短，奶黄色的领结却很大。许姨给他端了一只空碗。|许姨：矮桌留着。等他回来吃饭，我还想问问他，怎么知道我这桌子晃的。','晚上有个穿工装的年轻人坐到长桌尽头。许姨一边说没认出来，一边已经把他碗里的香菜挑出来了。|小昱朝小衡挤挤眼，默默把剩下的香菜拨到自己碗里。']},
+ {title:'失物柜里的夏天',cast:'陈师傅 · 候车室',reward:'站台的充电长椅',where:[18,19,20,18],tasks:['看看十八号柜','听见口袋里的铃声','认出那一片田','把失物还给车站'],
+ opening:'候车室十八号柜没有钥匙孔，只有一道窄窄的插口。小昱把没电的手机往旁边一放，里面滑出来三根充电线。|陈师傅：上回有个人借了条线，走的时候忘在车上。回来赔了我三条。|小昱：是我这种人能干出来的事。|陈师傅：这三条都没人领。你帮我想想，失物柜要留到什么时候才算完？',
+ question:'末班车快来了。还有半小时。',pair:['去站台找失主','试着借给下一位'],
+ answer:['三条线缠得解不开。小昱捋出一头，发现线尾还系着一枚铜铃。','她把线插好，屏幕亮了一下。屏保里有一张麦田的照片，右下角却没有日期。'],
+ middle:['铜铃上刻着「靠窗下铺」。站台另一头，有人用同样的节奏敲着玻璃。','借线的女孩在另一侧车窗后向她比划。隔着玻璃听不清声音，只听见一串敲击。'],
+ twist:'车窗里闪过一片田。第一次看见的是稻草人，第二次是个戴帽子的小孩。|第三次，小孩冲着车尾拼命挥手。|陈师傅：小时候我爸在这一段修路。我每次坐车，都得数着电线杆等他。|小昱把快门往前提了一秒。这一次，画面里两只手都举起来了。',
+ end:['陈师傅在失物簿上写了个「还」。停了一下，又在后头添了个「在」。|陈师傅：还在这儿。谁来都能用。|他把一根充电线固定在最靠窗的椅子旁。','女孩下车前往十八号柜里放了张纸条。上面写着「下一位，充满了记得拔。」|陈师傅把那张纸贴到了新装的插座旁。第二天，纸条下面多了一颗歪歪扭扭的红心。']},
+ {title:'阿禾的休息日',cast:'阿禾 · 明天邮局',reward:'晚风里的休息吊牌',where:[30,22,6,30],tasks:['接下半天班','找寄件人的笔迹','晒一晒卡住的信','替阿禾留半天'],
+ opening:'阿禾请小昱替半天班。交接单写了整整两页，最后一条是「别碰最里面那格」。|阿禾走后没多久，那一格开始打嗝。|一张接着一张，吐出来几十封没贴邮票的信。地址全写着明天。|最上面一封是食堂的饭票，背面画了个小太阳，下面是两条腿。太阳正使劲往门外跑。',
+ question:'分拣机响个不停。',pair:['先把机器停下来','先把饭票送出去'],
+ answer:['小昱沿着电线摸到插头。拔下去那一刻，窗外响起久违的鸟叫。|机器后面贴着一张借书条。','值班室没人接饭票。小昱把它翻过来，在太阳脚边找到一行很小的字。河边书屋。'],
+ middle:['借书条的背面是半张请假单。「事由」那一栏擦过好多次，快磨穿了。','书屋的人说，那个画太阳的女孩每次都来得太晚。关门以后，她就坐在门口看借阅目录。'],
+ twist:'阳光照在那些没寄出的信上。最下面三行字慢慢透了出来。|「明天想去河边坐坐。」「明天去书屋。」「明天在家里多躺一会儿。」|每张的日期都隔着一天。每张的收件人都是阿禾。|小昱：她怎么连想歇一会儿，都得先写申请呀。|说完这句，她把自己手机上刚设好的第二个闹钟关掉了。',
+ end:['阿禾：停了这么久，今天的信怎么办？|小昱：有一封我已经送到了。|她翻过营业牌。背面是她刚画的小太阳，正翘着两条腿，在河边吹风。','阿禾回来的时候，饭盒还温着。她慢慢把饭吃完，把装饭票的夹子别到窗帘上。|阿禾：明早开门之前，你陪我去河边转一小圈吧。半圈也行。']}]
+const jobStage=i=>voyage().jobs[i]?.step||0
+const jobCount=()=>jobs.filter((_,i)=>jobStage(i)===4).length
+function neighbors(){
+ if(completed()<2){ask('还没开门','第二章修好分拣台以后，就会有人来寄信。',[['继续主线',follow],['回去',walk]]);return}
+ panel('街坊来信　'+jobCount()+' / 3',()=>'<div class="neighborGrid">'+jobs.map((j,i)=>{
+ const a=jobStage(i)
+ return btn('<i class="miniArt"></i><strong>'+j.title+'</strong><small>'+j.cast+'</small><div>'+(a===4?'✓ '+j.reward:'第'+national[a]+'幕 · '+j.tasks[a])+'</div>',()=>{if(a<4)leadTo(j.where[a],'job'+i);else jobAfter(i)})
+ }).join('')+'</div>'+row(btn('今日偶遇',smallEvent,'gold'),btn('我的成长',growth),btn('回到街上',walk)),true)
+ front.querySelectorAll('.miniArt').forEach((el,i)=>{vignette(el,[10,12,19][i]);el.style.backgroundPosition='center '+[100,0,0][i]+'%'})
+}
+function jobAfter(i){
+ const j=jobs[i],p=voyage().jobs[i]
+ ask(j.title+' · 后来',j.end[p.choice].split('|').at(-1),[['回去看看',()=>zone(j.where[3],48)],['街坊来信',neighbors]])
+}
+function runJob(i){
+ const j=jobs[i],p=voyage().jobs[i]??={step:0}
+ const done=()=>{
+  const a=p.step++
+  s.journal.push([j.title+' · '+j.tasks[a],[j.answer[p.choice],j.middle[p.choice],j.twist,j.end[p.choice]][a].split('|').at(-1)])
+  save();chord()
+  ask(p.step===4?'街坊的谢礼　·　'+j.reward:j.title+'　'+p.step+' / 4',p.step===4?['小碗摆在小椅子旁。回到小馆可以一起吃饭。','回到车厢，侧袋里随身带着充电线。','主街挂起了休息吊牌，随时可以在邮局打个盹。'][i]:'下一幕　'+places[j.where[p.step]][0]+' · '+j.tasks[p.step],[[p.step===4?'收下谢礼':'接着走',()=>p.step===4?walk():leadTo(j.where[p.step],'job'+i)],['以后再来',walk]])
+ }
+ if(!p.step){talk(j.cast,j.opening,()=>ask(j.title,j.question,j.pair.map((l,k)=>[l,()=>{p.choice=k;talk(j.cast,j.answer[k],done)}])));return}
+ if(p.step===1){talk(j.cast,j.middle[p.choice],()=>{
+ if(!i)lettersGame('linen',[['把小衡垫高一点',1,'挑一样能稳稳托住他的。'],['量一下碗底',0,'需要知道尺寸。'],['把两块布接起来',2,'针脚不要露在外面。'],['拦住晃动的桌脚',1,'和垫高的原理一样。']],['卷尺','软垫','针线'],done)
+ else if(i===1)echoGame('bell',done)
+ else wipeGlass('holiday','擦掉墨水，看清请假单上的签名','申请人　／　阿禾',done)
+ });return}
+ if(p.step===2){
+ const after=()=>talk(j.cast,j.twist,done)
+ if(i===1)windCatch('field',after)
+ else if(i===2)lettersGame('rest',[['把已写好的申请寄出去',0,'这件事现在就能做。'],['把十年的邮件都回完',1,'这件事需要许多天。'],['吃掉还热的午饭',0,'饭快凉了。'],['把所有人明天的事排好',1,'明天的事明天再想。']],['现在','放一放'],after)
+ else after()
+ return
+ }
+ talk(j.cast,j.end[p.choice],done)
+}
+const errands=[
+ ['阳台上有只没晾干的袖子','出门时，袖口还是凉的。小衡已经坐进背包，露出那只歪帽子。','先去赶车','再晒一会儿','风从车窗灌进来。干了的袖口粘着一颗小小的蒲公英。','袖子干了。错过的那班车正好在对面驶过去，车窗里有人朝你挥手。'],
+ ['小衡占了半个枕头','醒来时她枕着床单，小衡倒是舒舒服服躺在正中间。','把他挪到床头','跟他挤一挤','她睁开眼就看见一只白帽子，跟床头的闹钟一样高。','两张枕巾都皱了。她把褶子当成两条小河，给小衡讲了一趟船的故事。'],
+ ['吃不完的第二份','许姨多包了一份早餐。纸袋被热气洇出一片深色。','送到邮局','带上列车','阿禾又带回来一只保温盒。这回里面装了切得歪歪扭扭的苹果。','检票员把袋子递回来，里面多了一张写着「多谢」的旧车票。'],
+ ['伞骨松了','绸带只够扎一处。小昱一手握着伞，一手捏着自己的发尾。','先扎头发','先修伞','头发干了，背包湿透。小衡在里面被一层塑料袋稳稳裹住。','伞撑了一路。湿发晾在太阳下，卷到了耳朵边。'],
+ ['贴错的邮票','邮票贴倒了。纸上的小鱼正在天上游。','把它揭下来','给它画几朵云','小鱼回到水里。揭过的边角留下一道白浪。','邮局退了一封画着风筝的回信。风筝尾巴上跟着一条小鱼。'],
+ ['第一场雪的窗口','玻璃上起了雾。小衡被举到和窗台一样高。','画一辆火车','写下一个昱','太阳一照，车轮变成两滴水，一前一后跑下去。','字上面的日先化了。窗外刚好升起一轮真的太阳。'],
+ ['一本被折角的书','蓝皮书摊开在不认识的页码，折角底下压着一根头发。','读完这一页','找最初的那页','夹在下一页的是一张过期的车票。她认得票面上的站名。','开头的两个字还在。她找出旧信，跟着小声念了一遍。'],
+ ['回程最后一段路','站前路灯一盏一盏地亮。小昱脚疼得想把鞋带全解了。','搭末班车','坐下歇一会儿','车开起来才发现，鞋底粘着一小片金黄的银杏。','鞋带松了一格，脚就舒服多了。她抱着小衡看了十分钟来往的车。']
+]
+function dailyIndex(){return ((s.day||0)*3+1)%errands.length}
+function smallEvent(){
+ let v=voyage(),i=dailyIndex(),[t,desc,a,b,left,right]=errands[i],day=s.day||0
+ if(v.pending&&v.pending.day<day){
+ const letter=v.pending;delete v.pending
+ s.journal.push(['隔日回音 · '+letter.title,letter.text]);save()
+ talk('昨天的回音',letter.text,smallEvent);return
+ }
+ if(v.pending){ask('今天已经留了个约定','明天再来看看，这个选择会带来什么。',[['睡到明天',()=>{newDay();changeHour();smallEvent()}],['去别处',walk]]);return}
+ ask(t,desc,[a,b].map((l,k)=>[l,()=>{v.pending={title:t,day,text:k?right:left};s.journal.push(['第 '+(day+1)+' 天 · '+t,l]);save();walk();toast('明天到「街坊」看看后续。')}]))
+}
+function addJobs(){
+ jobs.forEach((j,i)=>{for(let n of new Set(j.where))places[n][2].push([[71,32,55][i],j.title,'job'+i])})
+ places[30][2].push([36,'挂休息牌','closed'])
+}
+function jobsFilter(id,n){
+ if(id==='village')return completed()>=2
+ if(id==='closed')return jobStage(2)===4
+ if(id==='againTrain')return flag('rails')
+ if(id==='viewclock')return flag('beam')
+ if(id==='festival')return flag('river')
+ if(!id.startsWith('job'))return true
+ let i=+id.slice(-1)
+ return completed()>=2&&jobs[i].where[jobStage(i)]===n
+}
+
+let film=null,beacon=null,velocity=0,footTime=0,reachShot=null
+function loadFilm(){
+ const im=images[20]
+ if(!im.naturalWidth)return
+ const c=document.createElement('canvas');c.width=im.width;c.height=im.height
+ const ctx=c.getContext('2d');ctx.drawImage(im,0,0)
+ let pixels=ctx.getImageData(0,0,c.width,c.height),a=pixels.data
+ for(let j=3;j<a.length;j+=4)a[j]=clamp((a[j]-212)*8.3,0,255)
+ ctx.putImageData(pixels,0,0);film=c
+}
+if(images[20].naturalWidth)loadFilm();else images[20].onload=loadFilm
+function walkingFrame(x,y,d,h){
+ const order=[0,1,2,4,5,6,7,8,10,11],slot=Math.floor(phase*order.length/(2*Math.PI))%order.length,k=order[slot]
+ const row=k>=6?1:0,col=k%6,edge=[0,282,512,768,1024,1288,1536],l=edge[col],w=edge[col+1]-l
+ const pivot=col*256+[138,141,143,141,139,138,128,124,119,116,116,120][k]
+ const a=h/470
+ g.save();g.translate(x,y);g.scale(d*a,a)
+ g.drawImage(film,l,row*512,w,490,l-pivot,-(row?473:470),w,490)
+ g.restore()
+}
+function bendFrame(x,y,d,h){
+ const im=images[22]
+ const k=clamp(Math.round(7*Math.sin(Math.PI*Math.min(1,(time-reachShot.at)/1.07))),0,7)
+ const u=im.width/4,v=im.height/2,f=h/530
+ g.save();g.translate(x,y);g.scale(d*f,f)
+ if(k===4){g.beginPath();g.rect(-200,-500,400,459);g.rect(-200,-41,231,80);g.clip()}
+ g.drawImage(im,k%4*u,(k>>2)*v,u,v,-[199,185,183,177,180,170,155,146][k],k<4?-503:-479,u,v)
+ g.restore()
+ if(s.born)drawCell(g,18,4,x-d*(16+k*4),y-119+k*6,55,d)
+}
+function act(point){
+ if(!reduced&&images[22].naturalWidth&&['sock','mist','cog','sack','boat','shore','desk','make','flower','plot','halfA','halfB','ink','rescue','register'].includes(point[2])){
+  state('reach');reachShot={at:time,then:()=>interact(point)};return
+ }
+ interact(point)
+}
+function sceneLife(n,t){
+ cameos(n,t)
+ if(mode==='walk'&&beacon?.n===n&&beacon.t>t){
+  const x=beacon.x*scale-cam,y=beacon.y*6.75
+  glow(x,y,72,'255,238,132',.65)
+  g.beginPath();g.arc(x,y,29+Math.sin(t*5)*7,0,7);g.strokeStyle='#ffedae';g.lineWidth=3;g.stroke()
+ }
+ if(n===0){
+  const x=365-cam
+  if(s.letter){
+   glow(x,362,110,'255,166,65',flag('sorter')?.9:.36)
+   for(let i=0;i<(completed()||1);i++){
+    let u=x+i*34-80,v=327+Math.sin(i*.75)*19
+    glow(u,v,26);oval(u,v,7,11,'#f5a64c');rect(u,v+9,2,9,'#e05927')
+   }
+  }
+  if(flag('rescue')){
+   const xx=554-cam
+   rect(xx-77,504,154,11,'#6e412c')
+   for(let j=-1;j<2;j++){
+    const u=xx+43*j
+    if(branchHome()){
+     oval(u,491,24,14,'#ae5835');oval(u,487,20,12,'#f6bc65')
+     for(let k=-1;k<2;k++){oval(u+8*k,484,2,5,'#c37d44');oval(u+5*Math.sin(t+j+k)+k*7,463-((t*22+52*j+10*k)%43+43)%43,3,8,'#fff4e952')}
+    }else{
+     rect(u,441,4,67,'#537440');oval(u-9,469,11,5,'#91a743')
+     for(let k=0;k<12;k++)oval(u+13*Math.cos(k*.524),441+13*Math.sin(k*.524),6,6,'#ffbe32')
+     oval(u,441,10,10,'#834728')
+    }
+   }
+  }
+  if(jobStage(2)===4){g.save();g.translate(x,420);g.rotate(.08*Math.sin(t));rect(-31,-15,62,31,'#f6deb1');g.font='17px serif';g.fillStyle='#5a3426';g.fillText('休息中',-26,6);g.restore()}
+ }
+ if(n===13&&jobStage(0)===4){
+  let x=520-cam;rect(x-54,529,108,11,'#bd8547');for(const j of [-1,1])rect(x+j*42,539,7,45,'#76432a')
+  drawCell(g,18,4,x,484,98)
+ }
+ if(n===31&&flag('rails')){
+  const x=2190-(reduced?1300:t*132%2600)-cam*.44
+  for(let i=0;i<4;i++){let u=x+245*i;rect(u,356,241,58,'#233c3e');rect(u,397,241,3,'#dacd8b');for(let j=0;j<7;j++)rect(u+14+j*32,366,20,21,'#ffe4a7')}
+ }
+ if(n===32){
+  const x=845-cam;glow(x,264,172,'255,188,55',flag('beam')?.85:.26)
+  if(flag('beam')){g.save();g.translate(x,264);g.rotate(reduced?0:Math.sin(t*.47)*.26)
+  g.beginPath();g.moveTo(0,0);g.lineTo(-1200,-180);g.lineTo(-1200,160);g.closePath();g.fillStyle='#ffe39535';g.fill();g.restore()}
+ }
+ if(n===33){
+ for(let k=0;k<19;k++){
+  let x=(125*k+Math.sin(k+t*.4)*18-cam*.75),y=135+Math.sin(k*2.17+t*.48)*94+24*(k%4)
+  glow(x,y,36);oval(x,y,7,12,'#ffd479');rect(x,y+11,1,7,'#ff7b3d')
+ }}
+}
+function animateStep(dt,delta){
+ const run=move&&completed()>=3,limit=run?32:21
+ velocity=Math.min(limit,velocity+dt*100)
+ if(!delta)velocity=0
+ return velocity*dt
+}
+function gatherPassing(){
+ if(foundCount()<24||!walking||mode!=='walk')return
+ const j=finds[s.zone]?.findIndex(([x,y],i)=>Math.abs(x-s.x)<1.2&&!found(s.zone,i))
+ if(j>=0){const [x,y,l,t]=finds[s.zone][j];addPage(foundKey(s.zone,j),'拾光 · '+l,t);s.latest=[s.zone,j];toast('小衡发现了 · '+l)}
+}
+function castSprite(c,i,x,y,h){
+ const im=images[23];if(!im?.naturalWidth)return
+ const w=im.width/3,bounds=[[0,507],[548,995],[1068,1499]][i],a=h/im.height,b=bounds[1]-bounds[0]
+ c.drawImage(im,bounds[0],0,b,im.height,x-b*a*.5,y-h,b*a,h)
+}
+function cameos(n,t){
+ const people={13:[0,71],18:[1,32],30:[2,25],22:[2,55],19:[1,50],11:[0,65]}
+ if(people[n]&&completed()>=1){
+ const [i,p]=people[n],x=p*scale-cam
+ oval(x,574,36,6,'#18242856')
+ castSprite(g,i,x,574,204+1.2*Math.sin(t*2))
+ }
+ if(n===33&&jobCount()===3)for(let i=0;i<3;i++)castSprite(g,i,(65+i*6)*scale-cam,584,197)
+}
+function castFace(i){
+ const el=document.createElement('canvas');el.className='portrait';el.width=480;el.height=480
+ castSprite(el.getContext('2d'),i,240,1040,1024)
+ return el
+}
+function groupShot(){
+ if(jobCount()!==3){ask('河灯节 · 空着的位置','等许姨、陈师傅和阿禾的心事都有了着落，再约他们来河边照张相吧。',[['看看还差谁',neighbors],['去走走',walk]]);return}
+ if(!images[23].naturalWidth){toast('合照还在准备，等大家到齐再试试。');return}
+ s.x=68;cam=Math.round(clamp(s.x*scale-600,0,W-1200));postcard(true)
+}
+function poseGroup(){
+ const im=images[19]
+ g.drawImage(im,0,im.height*.75+4,im.width,im.height*.25-8,0,0,1200,675)
+ for(let x of [300,490,700,900])oval(x,605,86,16,'#19182178')
+ castSprite(g,0,300,607,409);castSprite(g,1,490,607,425);castSprite(g,2,900,607,403)
+ drawCell(g,16,0,700,410,431,1);drawCell(g,18,s.vest?7:3,721,419,112)
+}
+
 const rotated=()=>matchMedia('(orientation:portrait)').matches
 let shown=[]
 const cared=()=>s.done.food||s.done.bed||s.extras?.cover||s.extras?.meal
-const keepsake=()=>s.harvest||s.done.bunk||s.done.breakfast||s.done.arrive||s.done.view||s.done.bench||s.done.phoneL&&s.done.phoneR||s.done.polish
-const stampsNeeded=()=>!s.legacy&&!s.bound&&totalStamps()<2
 function need(n){
  if(n===0||n===6||n===26)return ''
  if(!s.born)return '先回房间，拿起窗边的白袜子'
- if(s.legacy&&n<26)return ''
+ if(n>=30)return postNeed(n)
+ if((s.legacy||s.previousTrip&&s.visited[n])&&n<26)return ''
  if(n===10||n===12)return ''
  if(n===27)return s.done.wash?'':'先在房间晾衣服，打开通往花园的小门'
- if(n===8&&s.done.mirror)return ''
- if(n===8&&!s.done.mirror)return '在房间梳妆镜前选一枚发夹'
+ if(n===8)return s.done.mirror?'':'在房间梳妆镜前选一枚发夹'
  if(!s.letter)return '先去主街绿色邮筒，拆开六月的信'
- if([9,18,19,20,21].includes(n)&&!cared())return '先带小衡吃饭，或回家给他盖毯子'
+ if([18,19,20].includes(n)&&!cared()&&completed()<2)return '先在小馆吃饭，或修好分拣台'
+ if([9,21].includes(n)&&!cared()&&!s.tomorrow?.[1])return '先带小衡吃饭，或回家给他盖毯子'
  if(n===9&&!s.done.train&&!s.tomorrow?.[1])return '在主街的沈阳线车站收拾好挎包'
- if([22,23,25].includes(n)&&!hasLife())return '留下一件日常，河边的书屋就会开门'
+ if([22,23,25].includes(n)&&!hasLife()&&!flag('mist'))return '留下一件日常，或擦亮邮局的玻璃'
  if(n===4&&!s.done.house)return '沿为什么街走到无门牌旧房'
  if(n===5&&!s.visited[4])return '从为什么街的无门牌旧房下楼'
- if(n===7&&!s.bound&&(!cared()||!keepsake()||stampsNeeded()||!hasLife()))return nextStep()[0]
+ if(n===7&&!s.bound&&!flag('beam')&&!s.previousTrip)return '第五章，先让灯塔的光照亮签名'
  if([28,29].includes(n)&&!s.tomorrow?.[1])return '寄出「自己的路」，领取下一张车票'
  return ''
 }
 function locked(n){
  ask('雾还没散',need(n),[['去看看',()=>{
   if(!s.born){zone(6,53);return}
+  if(n>=30||n===7){guide();return}
   if(n===8||n===27){zone(6,n===8?68:47);return}
   if(!s.letter){zone(0,49);return}
   if(n===4||n===5){zone(3,87);return}
@@ -1756,34 +2568,17 @@ function locked(n){
   guide()
  }],['先留下来',walk]])
 }
-function nextStep(){
- if(!s.born)return s.zone===26?['把白袜子做成小衡',birth]:['拿起窗边的白袜子',()=>zone(26)]
- if(!s.letter)return ['到绿色邮筒取信',()=>zone(0,49)]
- if(!s.bound&&!s.legacy){
- if(!cared()||!hasLife())return ['吃点东西，或叠好毯子',()=>zone(0,34)]
- if(!keepsake())return ['留一段经历 · 远行、种花或出门',experiences]
- if(stampsNeeded())return ['收集两枚邮印　'+totalStamps()+' / 2',()=>trailGuide()]
- }
- if(!s.bound&&!hasLife())return ['留下一件日常',()=>zone(6,47)]
- if(!s.bound)return ['树根下的档案　'+got()+' / 3',()=>zone(7,got()===3?90:31)]
- if(!s.center)return ['回到邮筒，选一页寄给六月',()=>zone(0,49)]
- return ['三盏灯　'+Object.keys(s.endings||{}).length+' / 3 · 再寄信',()=>zone(0,49)]
-}
-function experiences(){
- ask('今天要写点什么','选一段想留下的经历。哪条路都能给六月写回信。',[
- ['坐车去看窗外',()=>zone(s.done.train?9:0,s.done.train?24:76)],['晾好衣服，养一枝花',()=>s.done.wash?zone(27):zone(6,47)],['去工作室做指甲',()=>s.done.mirror?zone(8,25):zone(6,68)],['听完两边的电话',()=>zone(s.done.phoneL?3:2,s.done.phoneL?47:45)],['去天空长椅坐坐',()=>zone(s.visited[4]?5:3,s.visited[4]?49:87)]])
-}
-function guide(){
- const [label,go]=nextStep()
- panel('下一站',()=>'<p>'+label+'</p>'+row(btn('去这里',go,'gold'),btn('散步册 · '+totalStamps()+'/16',()=>trailGuide()),btn('今天的日历',almanac))+'<p class="faint">'+(s.born&&s.letter?routeHint():'八月十三日 · 从一只白袜子开始')+'</p>'+row(btn('本地物件',nearby),btn('城里有哪些地方',streetList),btn('拾光 · '+foundCount()+'/40',cabinet),btn(s.tipsOff?'恢复提示':'收起提示',()=>{s.tipsOff=!s.tipsOff;walk()}))+row(...[s.tomorrow?.[0]?btn('晨间生活',routine):'',s.tomorrow?.[1]?btn('领取车票',tickets):'',s.tomorrow?.[2]?btn('回到树下',reunion):'']))
-}
 function visible(n){
+ const q=nowQuest()
  return places[n][2].filter(([,l,id,t,v])=>{
  if(!s.born)return ['home','door','sock','make','goHome','thread','roll','lamp'].includes(id)
+ if(id==='dailyNote'&&completed()<2)return false
+ if(!jobsFilter(id,n))return false
+ if(postScenes[id])return q.id===id&&q.n===n
  if(id==='homeLife')return s.tomorrow?.[0]
  if(id==='decorate')return s.legacy||s.tomorrow?.[0]
  if(id==='meet')return s.tomorrow?.[2]
- if(id==='train')return !need(18)
+ if(id==='train')return s.done.train||s.tomorrow?.[1]||cared()
  if(id==='food')return s.letter
  if(id==='depart')return s.tomorrow?.[1]
  return v==null||!need(v)
@@ -1796,12 +2591,12 @@ function nearby(){
  panel(places[s.zone][0]+' · 附近',()=>'<p class="faint">'+places[s.zone][1]+'</p>'+row(...list.map(p=>btn((s.done[p[2]]?'✓ ':'')+p[1],()=>{walk();travel(p)},p[2].startsWith('task')||p===closest?'gold':'')))+row(btn('下一站',guide),btn('拍照',postcard),btn('散步册',()=>trailGuide()),btn('回到街上',walk)))
 }
 function streetList(old=oldLand(s.zone)){
- const ids=(old?[1,2,15,14,3,16,4,17,5,24]:[6,0,26,10,12,27,8,11,13,22,23,7,18,19,9,20,21,25,29,28])
- panel(old?'执衡 · 城里的路':'昱城 · 慢慢长大的街道',()=>'<div class="faint">已到访 '+Object.keys(s.visited).length+' / 30　·　点雾中的地名查看开放条件</div><div class="gazette">'+ids.map(n=>btn((need(n)?'雾 · ':s.visited[n]?'✓ ':'')+places[n][0],()=>zone(n),need(n)?'muted':n===s.zone?'gold':'')).join('')+'</div>'+row(btn(old?'去昱城':'看执衡',()=>streetList(!old)),btn('双城图',map),btn('散步册',()=>trailGuide()),btn('返回',walk)),true)
+ const ids=(old?[1,2,15,14,3,16,4,17,5,24]:[6,0,26,30,31,32,33,10,12,27,8,11,13,22,23,7,18,19,9,20,21,25,29,28])
+ panel(old?'执衡 · 城里的路':'昱城 · 慢慢长大的街道',()=>'<div class="faint">已到访 '+Object.keys(s.visited).length+' / 34　·　点雾中的地名查看开放条件</div><div class="gazette">'+ids.map(n=>btn((need(n)?'雾 · ':s.visited[n]?'✓ ':'')+places[n][0],()=>zone(n),need(n)?'muted':n===s.zone?'gold':'')).join('')+'</div>'+row(btn(old?'去昱城':'看执衡',()=>streetList(!old)),btn('双城图',map),btn('散步册',()=>trailGuide()),btn('返回',walk)),true)
 }
 function atlasView(old=false){
  state('atlas')
- let ids=old?[1,2,3,4,5,24]:[6,0,26,10,12,27,8,22,18,7,29,28]
+ let ids=old?[1,2,3,4,5,24]:[6,0,30,31,32,33,26,10,12,27,8,22,18,7,29,28]
  const points=ids.filter(n=>!need(n))
  front.innerHTML='<div class="veil atlas"><div class="earth">'+btn('昱城',()=>atlasView(false),'place yu '+(old?'':'chosen'))+btn('执衡',()=>atlasView(true),'place zhi '+(old?'chosen':''))+'</div><div class="mapBox"><div class="lead">小昱的世界　 /　 轻触画里的城</div><h2>'+(old?'执衡':'昱城')+'</h2><p>'+(old?(s.sealed?'门已经合上。钥匙一直在我手里。':'左边通向生活，右边通向那些想问的话。'):'路从住过的房间往外长。雾里的地方，等我真的去过再画。')+'</p><div class="mapRows">'+points.map(n=>btn(places[n][0],()=>zone(n,n===1?50:n===0?49:45),n===s.zone?'current':'')).join('')+'</div><div class="atlasFooter">'+btn('全部街景',()=>streetList(old),'link')+btn('原画',()=>paintings(8,()=>atlasView(old)),'link')+btn(old?s.sealed?'打开城门':'合上城门':'散步册',old?gateChoice:()=>trailGuide(),'link')+btn('返回',walk,'link')+'</div></div></div>'
  vignette(front.querySelector('.earth'),8)
@@ -1912,8 +2707,11 @@ extendCity()
 openingArchive()
 linkTrails()
 addPlaces()
+makeDistrict()
+addJobs()
 if(started&&!s.edition&&s.formed){s.legacy=true;s.born=true;for(const [i,name] of ['家里的灯','自己的路','城里的树'].entries())if(s.endings?.[name]||s.center===name){s.tomorrow??={};s.tomorrow[i]=true}}
-s.edition=3
+if(started&&s.edition!==4&&s.formed)s.previousTrip=true
+s.edition=4
 if(s.hung)hangPhoto(s.hung)
 title();requestAnimationFrame(frame)
 
